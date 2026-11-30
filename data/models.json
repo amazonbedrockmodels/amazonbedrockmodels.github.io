@@ -520,9 +520,11 @@
       "maxOutputTokens": "128,000 tokens",
       "apisSupported": {},
       "endpointsSupported": {
-        "bedrockMantle": false
+        "bedrockMantle": true
       },
-      "mantleRegions": [],
+      "mantleRegions": [
+        "us-east-1"
+      ],
       "pricing": {},
       "modelCardUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-2-astra.html"
     }
@@ -1439,9 +1441,11 @@
       "maxOutputTokens": "128,000t tokens",
       "apisSupported": {},
       "endpointsSupported": {
-        "bedrockMantle": false
+        "bedrockMantle": true
       },
-      "mantleRegions": [],
+      "mantleRegions": [
+        "us-east-1"
+      ],
       "pricing": {},
       "modelCardUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-2-sol.html"
     }

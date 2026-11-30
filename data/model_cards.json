@@ -2481,7 +2481,7 @@
       "pricing": {},
       "apisSupported": {},
       "endpointsSupported": {
-        "bedrockMantle": false
+        "bedrockMantle": true
       },
       "modelIds": [
         "global.openai.gpt-6.2-astra",
@@ -2490,7 +2490,10 @@
         "text.format.type",
         "us.openai.gpt-6.2-astra"
       ],
-      "mantleRegions": []
+      "mantleRegions": [
+        "us-east-1"
+      ],
+      "mantleCreated": 1793232000
     }
   },
   "openai-gpt-6-2-sol": {
@@ -2503,7 +2506,7 @@
       "pricing": {},
       "apisSupported": {},
       "endpointsSupported": {
-        "bedrockMantle": false
+        "bedrockMantle": true
       },
       "modelIds": [
         "global.openai.gpt-6.2-sol",
@@ -2512,7 +2515,10 @@
         "text.format.type",
         "us.openai.gpt-6.2-sol"
       ],
-      "mantleRegions": []
+      "mantleRegions": [
+        "us-east-1"
+      ],
+      "mantleCreated": 1793232000
     }
   },
   "openai-gpt-6-astra": {
