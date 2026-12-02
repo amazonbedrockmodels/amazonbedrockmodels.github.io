@@ -37,6 +37,57 @@
       "mantleRegions": []
     }
   },
+  "amazon-ergo-1-0": {
+    "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+    "title": "Amazon Ergo-1.0",
+    "metadata": {
+      "modelLaunchDate": "December 1, 2026",
+      "contextWindow": "1M tokens",
+      "maxOutputTokens": "128K tokens",
+      "pricing": {},
+      "apisSupported": {},
+      "endpointsSupported": {
+        "bedrockMantle": false
+      },
+      "modelIds": [
+        "amazon.ergo-1.0",
+        "global.amazon.ergo-1.0",
+        "us.amazon.ergo-1.0"
+      ],
+      "mantleRegions": []
+    }
+  },
+  "amazon-ergo-1-0-license": {
+    "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0-license.html",
+    "title": "Amazon Ergo Open-Weights License",
+    "metadata": {
+      "pricing": {},
+      "apisSupported": {},
+      "endpointsSupported": {
+        "bedrockMantle": false
+      },
+      "mantleRegions": []
+    }
+  },
+  "amazon-ergo-1-0-coding-tools": {
+    "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0-coding-tools.html",
+    "title": "Use Amazon Ergo-1.0 with coding tools",
+    "metadata": {
+      "pricing": {},
+      "apisSupported": {},
+      "endpointsSupported": {
+        "bedrockMantle": false
+      },
+      "modelIds": [
+        "amazon.ergo-1.0",
+        "config.toml",
+        "global.amazon.ergo-1.0",
+        "limit.output",
+        "us.amazon.ergo-1.0"
+      ],
+      "mantleRegions": []
+    }
+  },
   "amazon-nova-2-lite": {
     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-2-lite.html",
     "title": "Nova 2 Lite",
@@ -2645,6 +2696,69 @@
         "us-east-1"
       ],
       "mantleCreated": 1789257600
+    }
+  },
+  "openai-gpt-daybreak-blue-6-luna": {
+    "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-daybreak-blue-6-luna.html",
+    "title": "Daybreak Blue: GPT-6 Luna",
+    "metadata": {
+      "modelLaunchDate": "December 1, 2026",
+      "contextWindow": "1,050,000t tokens",
+      "pricing": {},
+      "apisSupported": {},
+      "endpointsSupported": {
+        "bedrockMantle": false
+      },
+      "modelIds": [
+        "global.openai.gpt-daybreak-blue-6-luna",
+        "openai.gpt-daybreak-blue-6-luna",
+        "text.format",
+        "text.format.type",
+        "us.openai.gpt-daybreak-blue-6-luna"
+      ],
+      "mantleRegions": []
+    }
+  },
+  "openai-gpt-daybreak-blue-6-sol": {
+    "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-daybreak-blue-6-sol.html",
+    "title": "Daybreak Blue: GPT-6 Sol",
+    "metadata": {
+      "modelLaunchDate": "December 1, 2026",
+      "contextWindow": "1,050,000t tokens",
+      "pricing": {},
+      "apisSupported": {},
+      "endpointsSupported": {
+        "bedrockMantle": false
+      },
+      "modelIds": [
+        "global.openai.gpt-daybreak-blue-6-sol",
+        "openai.gpt-daybreak-blue-6-sol",
+        "text.format",
+        "text.format.type",
+        "us.openai.gpt-daybreak-blue-6-sol"
+      ],
+      "mantleRegions": []
+    }
+  },
+  "openai-gpt-6-cyber": {
+    "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-cyber.html",
+    "title": "Daybreak Red: GPT-6 Cyber",
+    "metadata": {
+      "modelLaunchDate": "December 1, 2026",
+      "contextWindow": "1,050,000t tokens",
+      "pricing": {},
+      "apisSupported": {},
+      "endpointsSupported": {
+        "bedrockMantle": false
+      },
+      "modelIds": [
+        "global.openai.gpt-6-cyber",
+        "openai.gpt-6-cyber",
+        "text.format",
+        "text.format.type",
+        "us.openai.gpt-6-cyber"
+      ],
+      "mantleRegions": []
     }
   },
   "openai-gpt-56-sol": {

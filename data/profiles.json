@@ -1059,6 +1059,25 @@
     "region": "ap-south-1"
   },
   {
+    "inferenceProfileName": "Global Amazon Ergo 1.0",
+    "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+    "createdAt": "2026-11-29 22:06:03.245679+00:00",
+    "updatedAt": "2026-11-29 22:06:03.245679+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ap-south-1:452954105288:inference-profile/global.amazon.ergo-1.0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/amazon.ergo-1.0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:ap-south-1::foundation-model/amazon.ergo-1.0"
+      }
+    ],
+    "inferenceProfileId": "global.amazon.ergo-1.0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "ap-south-1"
+  },
+  {
     "inferenceProfileName": "EU Nova Micro",
     "description": "Routes requests to Nova Micro in eu-central-1, eu-north-1, eu-west-1 and eu-west-3.",
     "createdAt": "2025-02-17 14:00:00+00:00",
@@ -2303,6 +2322,25 @@
       }
     ],
     "inferenceProfileId": "global.anthropic.claude-opus-4-5-20251101-v1:0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "eu-north-1"
+  },
+  {
+    "inferenceProfileName": "Global Amazon Ergo 1.0",
+    "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+    "createdAt": "2026-11-29 22:01:55.397867+00:00",
+    "updatedAt": "2026-11-29 22:01:55.397867+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:eu-north-1:452954105288:inference-profile/global.amazon.ergo-1.0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/amazon.ergo-1.0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:eu-north-1::foundation-model/amazon.ergo-1.0"
+      }
+    ],
+    "inferenceProfileId": "global.amazon.ergo-1.0",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "eu-north-1"
@@ -3645,6 +3683,25 @@
     "region": "eu-west-3"
   },
   {
+    "inferenceProfileName": "Global Amazon Ergo 1.0",
+    "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+    "createdAt": "2026-11-29 22:08:11.597882+00:00",
+    "updatedAt": "2026-11-29 22:08:11.597882+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:eu-west-3:452954105288:inference-profile/global.amazon.ergo-1.0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/amazon.ergo-1.0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:eu-west-3::foundation-model/amazon.ergo-1.0"
+      }
+    ],
+    "inferenceProfileId": "global.amazon.ergo-1.0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "eu-west-3"
+  },
+  {
     "inferenceProfileName": "Global Cohere Embed v4",
     "description": "Routes requests to Embed v4 globally across all supported AWS Regions.",
     "createdAt": "2025-10-01 03:42:03+00:00",
@@ -4800,6 +4857,25 @@
       }
     ],
     "inferenceProfileId": "global.anthropic.claude-opus-4-5-20251101-v1:0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "eu-west-2"
+  },
+  {
+    "inferenceProfileName": "Global Amazon Ergo 1.0",
+    "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+    "createdAt": "2026-11-29 22:28:18.586854+00:00",
+    "updatedAt": "2026-11-29 22:28:18.586854+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:eu-west-2:452954105288:inference-profile/global.amazon.ergo-1.0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/amazon.ergo-1.0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:eu-west-2::foundation-model/amazon.ergo-1.0"
+      }
+    ],
+    "inferenceProfileId": "global.amazon.ergo-1.0",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "eu-west-2"
@@ -6223,6 +6299,25 @@
     "region": "eu-west-1"
   },
   {
+    "inferenceProfileName": "Global Amazon Ergo 1.0",
+    "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+    "createdAt": "2026-11-29 22:13:56.309907+00:00",
+    "updatedAt": "2026-11-29 22:13:56.309907+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:eu-west-1:452954105288:inference-profile/global.amazon.ergo-1.0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/amazon.ergo-1.0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:eu-west-1::foundation-model/amazon.ergo-1.0"
+      }
+    ],
+    "inferenceProfileId": "global.amazon.ergo-1.0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "eu-west-1"
+  },
+  {
     "inferenceProfileName": "APAC Anthropic Claude 3.5 Sonnet v2",
     "description": "Routes requests to Anthropic Claude 3.5 Sonnet v2 in ap-southeast-2, ap-southeast-1, ap-northeast-2, ap-northeast-1, ap-south-1 and ap-northeast-3.",
     "createdAt": "2025-02-14 00:00:00+00:00",
@@ -7047,6 +7142,25 @@
       }
     ],
     "inferenceProfileId": "global.anthropic.claude-opus-4-5-20251101-v1:0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "ap-northeast-3"
+  },
+  {
+    "inferenceProfileName": "Global Amazon Ergo 1.0",
+    "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+    "createdAt": "2026-11-29 22:24:38.302459+00:00",
+    "updatedAt": "2026-11-29 22:24:38.302459+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ap-northeast-3:452954105288:inference-profile/global.amazon.ergo-1.0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/amazon.ergo-1.0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:ap-northeast-3::foundation-model/amazon.ergo-1.0"
+      }
+    ],
+    "inferenceProfileId": "global.amazon.ergo-1.0",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "ap-northeast-3"
@@ -8016,6 +8130,25 @@
       }
     ],
     "inferenceProfileId": "global.anthropic.claude-opus-4-5-20251101-v1:0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "ap-northeast-2"
+  },
+  {
+    "inferenceProfileName": "Global Amazon Ergo 1.0",
+    "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+    "createdAt": "2026-11-29 22:22:37.771073+00:00",
+    "updatedAt": "2026-11-29 22:22:37.771073+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ap-northeast-2:452954105288:inference-profile/global.amazon.ergo-1.0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/amazon.ergo-1.0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:ap-northeast-2::foundation-model/amazon.ergo-1.0"
+      }
+    ],
+    "inferenceProfileId": "global.amazon.ergo-1.0",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "ap-northeast-2"
@@ -9079,6 +9212,25 @@
       }
     ],
     "inferenceProfileId": "global.anthropic.claude-opus-4-5-20251101-v1:0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "ap-northeast-1"
+  },
+  {
+    "inferenceProfileName": "Global Amazon Ergo 1.0",
+    "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+    "createdAt": "2026-11-29 22:34:36.869628+00:00",
+    "updatedAt": "2026-11-29 22:34:36.869628+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ap-northeast-1:452954105288:inference-profile/global.amazon.ergo-1.0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/amazon.ergo-1.0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:ap-northeast-1::foundation-model/amazon.ergo-1.0"
+      }
+    ],
+    "inferenceProfileId": "global.amazon.ergo-1.0",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "ap-northeast-1"
@@ -10616,6 +10768,25 @@
     "region": "ca-central-1"
   },
   {
+    "inferenceProfileName": "Global Amazon Ergo 1.0",
+    "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+    "createdAt": "2026-11-29 22:46:25.924846+00:00",
+    "updatedAt": "2026-11-29 22:46:25.924846+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ca-central-1:452954105288:inference-profile/global.amazon.ergo-1.0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/amazon.ergo-1.0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:ca-central-1::foundation-model/amazon.ergo-1.0"
+      }
+    ],
+    "inferenceProfileId": "global.amazon.ergo-1.0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "ca-central-1"
+  },
+  {
     "inferenceProfileName": "Global Cohere Embed v4",
     "description": "Routes requests to Embed v4 globally across all supported AWS Regions.",
     "createdAt": "2025-10-01 03:38:35+00:00",
@@ -11276,6 +11447,25 @@
       }
     ],
     "inferenceProfileId": "global.anthropic.claude-opus-4-5-20251101-v1:0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "sa-east-1"
+  },
+  {
+    "inferenceProfileName": "Global Amazon Ergo 1.0",
+    "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+    "createdAt": "2026-11-29 22:18:28.817366+00:00",
+    "updatedAt": "2026-11-29 22:18:28.817366+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:sa-east-1:452954105288:inference-profile/global.amazon.ergo-1.0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/amazon.ergo-1.0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:sa-east-1::foundation-model/amazon.ergo-1.0"
+      }
+    ],
+    "inferenceProfileId": "global.amazon.ergo-1.0",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "sa-east-1"
@@ -12070,6 +12260,25 @@
       }
     ],
     "inferenceProfileId": "global.anthropic.claude-opus-4-5-20251101-v1:0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "ap-east-2"
+  },
+  {
+    "inferenceProfileName": "Global Amazon Ergo 1.0",
+    "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+    "createdAt": "2026-11-29 22:44:34.149485+00:00",
+    "updatedAt": "2026-11-29 22:44:34.149485+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ap-east-2:452954105288:inference-profile/global.amazon.ergo-1.0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/amazon.ergo-1.0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:ap-east-2::foundation-model/amazon.ergo-1.0"
+      }
+    ],
+    "inferenceProfileId": "global.amazon.ergo-1.0",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "ap-east-2"
@@ -12962,6 +13171,25 @@
       }
     ],
     "inferenceProfileId": "global.anthropic.claude-opus-4-5-20251101-v1:0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "ap-southeast-1"
+  },
+  {
+    "inferenceProfileName": "Global Amazon Ergo 1.0",
+    "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+    "createdAt": "2026-11-29 22:38:27.236711+00:00",
+    "updatedAt": "2026-11-29 22:38:27.236711+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ap-southeast-1:452954105288:inference-profile/global.amazon.ergo-1.0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/amazon.ergo-1.0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:ap-southeast-1::foundation-model/amazon.ergo-1.0"
+      }
+    ],
+    "inferenceProfileId": "global.amazon.ergo-1.0",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "ap-southeast-1"
@@ -14063,6 +14291,25 @@
       }
     ],
     "inferenceProfileId": "global.anthropic.claude-opus-4-5-20251101-v1:0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "ap-southeast-2"
+  },
+  {
+    "inferenceProfileName": "Global Amazon Ergo 1.0",
+    "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+    "createdAt": "2026-11-29 22:40:44.933104+00:00",
+    "updatedAt": "2026-11-29 22:40:44.933104+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ap-southeast-2:452954105288:inference-profile/global.amazon.ergo-1.0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/amazon.ergo-1.0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:ap-southeast-2::foundation-model/amazon.ergo-1.0"
+      }
+    ],
+    "inferenceProfileId": "global.amazon.ergo-1.0",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "ap-southeast-2"
@@ -15400,6 +15647,25 @@
       }
     ],
     "inferenceProfileId": "global.anthropic.claude-opus-4-5-20251101-v1:0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "eu-central-1"
+  },
+  {
+    "inferenceProfileName": "Global Amazon Ergo 1.0",
+    "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+    "createdAt": "2026-11-29 22:16:11.844735+00:00",
+    "updatedAt": "2026-11-29 22:16:11.844735+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:eu-central-1:452954105288:inference-profile/global.amazon.ergo-1.0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/amazon.ergo-1.0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:eu-central-1::foundation-model/amazon.ergo-1.0"
+      }
+    ],
+    "inferenceProfileId": "global.amazon.ergo-1.0",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "eu-central-1"
@@ -17627,6 +17893,50 @@
     "region": "us-east-1"
   },
   {
+    "inferenceProfileName": "US Amazon Ergo 1.0",
+    "description": "Routes requests to Ergo 1.0 in us-east-1, us-east-2, us-west-1, us-west-2.",
+    "createdAt": "2026-11-29 21:47:10.632221+00:00",
+    "updatedAt": "2026-11-29 21:47:10.632221+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:us-east-1:452954105288:inference-profile/us.amazon.ergo-1.0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-east-2::foundation-model/amazon.ergo-1.0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-west-1::foundation-model/amazon.ergo-1.0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-west-2::foundation-model/amazon.ergo-1.0"
+      }
+    ],
+    "inferenceProfileId": "us.amazon.ergo-1.0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "us-east-1"
+  },
+  {
+    "inferenceProfileName": "Global Amazon Ergo 1.0",
+    "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+    "createdAt": "2026-11-29 21:47:10.726065+00:00",
+    "updatedAt": "2026-11-29 21:47:10.726065+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:us-east-1:452954105288:inference-profile/global.amazon.ergo-1.0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/amazon.ergo-1.0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      }
+    ],
+    "inferenceProfileId": "global.amazon.ergo-1.0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "us-east-1"
+  },
+  {
     "inferenceProfileName": "US Anthropic Claude 3 Haiku",
     "description": "Routes requests to Anthropic Claude 3 Haiku in us-east-1, us-west-2 and us-east-2.",
     "createdAt": "2024-09-30 00:00:00+00:00",
@@ -19845,6 +20155,50 @@
     "region": "us-east-2"
   },
   {
+    "inferenceProfileName": "US Amazon Ergo 1.0",
+    "description": "Routes requests to Ergo 1.0 in us-east-1, us-east-2, us-west-1, us-west-2.",
+    "createdAt": "2026-11-29 21:22:29.182322+00:00",
+    "updatedAt": "2026-11-29 21:22:29.182322+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:us-east-2:452954105288:inference-profile/us.amazon.ergo-1.0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-east-2::foundation-model/amazon.ergo-1.0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-west-1::foundation-model/amazon.ergo-1.0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-west-2::foundation-model/amazon.ergo-1.0"
+      }
+    ],
+    "inferenceProfileId": "us.amazon.ergo-1.0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "us-east-2"
+  },
+  {
+    "inferenceProfileName": "Global Amazon Ergo 1.0",
+    "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+    "createdAt": "2026-11-29 21:22:29.277145+00:00",
+    "updatedAt": "2026-11-29 21:22:29.277145+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:us-east-2:452954105288:inference-profile/global.amazon.ergo-1.0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/amazon.ergo-1.0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-east-2::foundation-model/amazon.ergo-1.0"
+      }
+    ],
+    "inferenceProfileId": "global.amazon.ergo-1.0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "us-east-2"
+  },
+  {
     "inferenceProfileName": "US Cohere Embed v4",
     "description": "Routes requests to Embed v4 in us-east-1, us-east-2, us-west-1, us-west-2.",
     "createdAt": "2025-10-01 03:46:44.107705+00:00",
@@ -21565,6 +21919,50 @@
       }
     ],
     "inferenceProfileId": "global.anthropic.claude-opus-4-5-20251101-v1:0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "us-west-1"
+  },
+  {
+    "inferenceProfileName": "US Amazon Ergo 1.0",
+    "description": "Routes requests to Ergo 1.0 in us-east-1, us-east-2, us-west-1, us-west-2.",
+    "createdAt": "2026-11-29 21:51:02.230891+00:00",
+    "updatedAt": "2026-11-29 21:51:02.230891+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:us-west-1:452954105288:inference-profile/us.amazon.ergo-1.0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-east-2::foundation-model/amazon.ergo-1.0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-west-1::foundation-model/amazon.ergo-1.0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-west-2::foundation-model/amazon.ergo-1.0"
+      }
+    ],
+    "inferenceProfileId": "us.amazon.ergo-1.0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "us-west-1"
+  },
+  {
+    "inferenceProfileName": "Global Amazon Ergo 1.0",
+    "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+    "createdAt": "2026-11-29 21:51:02.321356+00:00",
+    "updatedAt": "2026-11-29 21:51:02.321356+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:us-west-1:452954105288:inference-profile/global.amazon.ergo-1.0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/amazon.ergo-1.0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-west-1::foundation-model/amazon.ergo-1.0"
+      }
+    ],
+    "inferenceProfileId": "global.amazon.ergo-1.0",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "us-west-1"
@@ -23768,6 +24166,50 @@
       }
     ],
     "inferenceProfileId": "global.anthropic.claude-opus-4-5-20251101-v1:0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "us-west-2"
+  },
+  {
+    "inferenceProfileName": "US Amazon Ergo 1.0",
+    "description": "Routes requests to Ergo 1.0 in us-east-1, us-east-2, us-west-1, us-west-2.",
+    "createdAt": "2026-11-29 21:49:15.578659+00:00",
+    "updatedAt": "2026-11-29 21:49:15.578659+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:us-west-2:452954105288:inference-profile/us.amazon.ergo-1.0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:us-east-1::foundation-model/amazon.ergo-1.0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-east-2::foundation-model/amazon.ergo-1.0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-west-1::foundation-model/amazon.ergo-1.0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-west-2::foundation-model/amazon.ergo-1.0"
+      }
+    ],
+    "inferenceProfileId": "us.amazon.ergo-1.0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "us-west-2"
+  },
+  {
+    "inferenceProfileName": "Global Amazon Ergo 1.0",
+    "description": "Routes requests to Ergo 1.0 globally across all supported AWS Regions.",
+    "createdAt": "2026-11-29 21:49:15.668782+00:00",
+    "updatedAt": "2026-11-29 21:49:15.668782+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:us-west-2:452954105288:inference-profile/global.amazon.ergo-1.0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/amazon.ergo-1.0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-west-2::foundation-model/amazon.ergo-1.0"
+      }
+    ],
+    "inferenceProfileId": "global.amazon.ergo-1.0",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "us-west-2"

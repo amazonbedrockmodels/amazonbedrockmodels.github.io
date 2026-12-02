@@ -9,6 +9,7 @@ An interactive, filterable table of all available Amazon Bedrock foundation mode
 <!-- BEGIN BETA_MODELS_TABLE -->
 | Model Name | Model ID | Provider |
 |---|---|---|
+| Ergo 1.0 | amazon.ergo-1.0 | Amazon |
 | Writer Palmyra Vision 7B | writer.palmyra-vision-7b | Writer |
 <!-- END BETA_MODELS_TABLE -->
 
