@@ -59,7 +59,7 @@
   },
   "amazon-ergo-1-0-license": {
     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0-license.html",
-    "title": "Amazon Ergo Open-Weights License",
+    "title": "Amazon Ergo License FAQs",
     "metadata": {
       "pricing": {},
       "apisSupported": {},
@@ -2704,6 +2704,7 @@
     "metadata": {
       "modelLaunchDate": "December 1, 2026",
       "contextWindow": "1,050,000t tokens",
+      "maxOutputTokens": "128,000 tokens",
       "pricing": {},
       "apisSupported": {},
       "endpointsSupported": {
@@ -2725,6 +2726,7 @@
     "metadata": {
       "modelLaunchDate": "December 1, 2026",
       "contextWindow": "1,050,000t tokens",
+      "maxOutputTokens": "128,000 tokens",
       "pricing": {},
       "apisSupported": {},
       "endpointsSupported": {
@@ -2746,6 +2748,7 @@
     "metadata": {
       "modelLaunchDate": "December 1, 2026",
       "contextWindow": "1,050,000t tokens",
+      "maxOutputTokens": "128,000 tokens",
       "pricing": {},
       "apisSupported": {},
       "endpointsSupported": {
