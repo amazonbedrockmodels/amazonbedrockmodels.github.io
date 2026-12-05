@@ -1078,6 +1078,25 @@
     "region": "ap-south-1"
   },
   {
+    "inferenceProfileName": "Global Z.AI GLM 5.4",
+    "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+    "createdAt": "2026-12-03 19:49:01.836722+00:00",
+    "updatedAt": "2026-12-03 19:49:01.836722+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ap-south-1:452954105288:inference-profile/global.zai.glm-5.4",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/zai.glm-5.4"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:ap-south-1::foundation-model/zai.glm-5.4"
+      }
+    ],
+    "inferenceProfileId": "global.zai.glm-5.4",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "ap-south-1"
+  },
+  {
     "inferenceProfileName": "EU Nova Micro",
     "description": "Routes requests to Nova Micro in eu-central-1, eu-north-1, eu-west-1 and eu-west-3.",
     "createdAt": "2025-02-17 14:00:00+00:00",
@@ -2341,6 +2360,25 @@
       }
     ],
     "inferenceProfileId": "global.amazon.ergo-1.0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "eu-north-1"
+  },
+  {
+    "inferenceProfileName": "Global Z.AI GLM 5.4",
+    "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+    "createdAt": "2026-12-03 19:48:59.034130+00:00",
+    "updatedAt": "2026-12-03 19:48:59.034130+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:eu-north-1:452954105288:inference-profile/global.zai.glm-5.4",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/zai.glm-5.4"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:eu-north-1::foundation-model/zai.glm-5.4"
+      }
+    ],
+    "inferenceProfileId": "global.zai.glm-5.4",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "eu-north-1"
@@ -3702,6 +3740,25 @@
     "region": "eu-west-3"
   },
   {
+    "inferenceProfileName": "Global Z.AI GLM 5.4",
+    "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+    "createdAt": "2026-12-03 19:48:51.938892+00:00",
+    "updatedAt": "2026-12-03 19:48:51.938892+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:eu-west-3:452954105288:inference-profile/global.zai.glm-5.4",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/zai.glm-5.4"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:eu-west-3::foundation-model/zai.glm-5.4"
+      }
+    ],
+    "inferenceProfileId": "global.zai.glm-5.4",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "eu-west-3"
+  },
+  {
     "inferenceProfileName": "Global Cohere Embed v4",
     "description": "Routes requests to Embed v4 globally across all supported AWS Regions.",
     "createdAt": "2025-10-01 03:42:03+00:00",
@@ -4876,6 +4933,25 @@
       }
     ],
     "inferenceProfileId": "global.amazon.ergo-1.0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "eu-west-2"
+  },
+  {
+    "inferenceProfileName": "Global Z.AI GLM 5.4",
+    "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+    "createdAt": "2026-12-03 19:52:30.246824+00:00",
+    "updatedAt": "2026-12-03 19:52:30.246824+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:eu-west-2:452954105288:inference-profile/global.zai.glm-5.4",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/zai.glm-5.4"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:eu-west-2::foundation-model/zai.glm-5.4"
+      }
+    ],
+    "inferenceProfileId": "global.zai.glm-5.4",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "eu-west-2"
@@ -6318,6 +6394,25 @@
     "region": "eu-west-1"
   },
   {
+    "inferenceProfileName": "Global Z.AI GLM 5.4",
+    "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+    "createdAt": "2026-12-03 19:50:42.392641+00:00",
+    "updatedAt": "2026-12-03 19:50:42.392641+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:eu-west-1:452954105288:inference-profile/global.zai.glm-5.4",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/zai.glm-5.4"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:eu-west-1::foundation-model/zai.glm-5.4"
+      }
+    ],
+    "inferenceProfileId": "global.zai.glm-5.4",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "eu-west-1"
+  },
+  {
     "inferenceProfileName": "APAC Anthropic Claude 3.5 Sonnet v2",
     "description": "Routes requests to Anthropic Claude 3.5 Sonnet v2 in ap-southeast-2, ap-southeast-1, ap-northeast-2, ap-northeast-1, ap-south-1 and ap-northeast-3.",
     "createdAt": "2025-02-14 00:00:00+00:00",
@@ -7161,6 +7256,25 @@
       }
     ],
     "inferenceProfileId": "global.amazon.ergo-1.0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "ap-northeast-3"
+  },
+  {
+    "inferenceProfileName": "Global Z.AI GLM 5.4",
+    "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+    "createdAt": "2026-12-03 19:52:08.454789+00:00",
+    "updatedAt": "2026-12-03 19:52:08.454789+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ap-northeast-3:452954105288:inference-profile/global.zai.glm-5.4",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/zai.glm-5.4"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:ap-northeast-3::foundation-model/zai.glm-5.4"
+      }
+    ],
+    "inferenceProfileId": "global.zai.glm-5.4",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "ap-northeast-3"
@@ -8149,6 +8263,25 @@
       }
     ],
     "inferenceProfileId": "global.amazon.ergo-1.0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "ap-northeast-2"
+  },
+  {
+    "inferenceProfileName": "Global Z.AI GLM 5.4",
+    "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+    "createdAt": "2026-12-03 19:52:20.200330+00:00",
+    "updatedAt": "2026-12-03 19:52:20.200330+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ap-northeast-2:452954105288:inference-profile/global.zai.glm-5.4",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/zai.glm-5.4"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:ap-northeast-2::foundation-model/zai.glm-5.4"
+      }
+    ],
+    "inferenceProfileId": "global.zai.glm-5.4",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "ap-northeast-2"
@@ -9231,6 +9364,25 @@
       }
     ],
     "inferenceProfileId": "global.amazon.ergo-1.0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "ap-northeast-1"
+  },
+  {
+    "inferenceProfileName": "Global Z.AI GLM 5.4",
+    "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+    "createdAt": "2026-12-03 19:53:34.058944+00:00",
+    "updatedAt": "2026-12-03 19:53:34.058944+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ap-northeast-1:452954105288:inference-profile/global.zai.glm-5.4",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/zai.glm-5.4"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:ap-northeast-1::foundation-model/zai.glm-5.4"
+      }
+    ],
+    "inferenceProfileId": "global.zai.glm-5.4",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "ap-northeast-1"
@@ -10787,6 +10939,25 @@
     "region": "ca-central-1"
   },
   {
+    "inferenceProfileName": "Global Z.AI GLM 5.4",
+    "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+    "createdAt": "2026-12-03 19:55:48.594816+00:00",
+    "updatedAt": "2026-12-03 19:55:48.594816+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ca-central-1:452954105288:inference-profile/global.zai.glm-5.4",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/zai.glm-5.4"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:ca-central-1::foundation-model/zai.glm-5.4"
+      }
+    ],
+    "inferenceProfileId": "global.zai.glm-5.4",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "ca-central-1"
+  },
+  {
     "inferenceProfileName": "Global Cohere Embed v4",
     "description": "Routes requests to Embed v4 globally across all supported AWS Regions.",
     "createdAt": "2025-10-01 03:38:35+00:00",
@@ -11466,6 +11637,25 @@
       }
     ],
     "inferenceProfileId": "global.amazon.ergo-1.0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "sa-east-1"
+  },
+  {
+    "inferenceProfileName": "Global Z.AI GLM 5.4",
+    "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+    "createdAt": "2026-12-03 19:50:45.880157+00:00",
+    "updatedAt": "2026-12-03 19:50:45.880157+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:sa-east-1:452954105288:inference-profile/global.zai.glm-5.4",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/zai.glm-5.4"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:sa-east-1::foundation-model/zai.glm-5.4"
+      }
+    ],
+    "inferenceProfileId": "global.zai.glm-5.4",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "sa-east-1"
@@ -12279,6 +12469,25 @@
       }
     ],
     "inferenceProfileId": "global.amazon.ergo-1.0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "ap-east-2"
+  },
+  {
+    "inferenceProfileName": "Global Z.AI GLM 5.4",
+    "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+    "createdAt": "2026-12-03 19:54:59.749341+00:00",
+    "updatedAt": "2026-12-03 19:54:59.749341+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ap-east-2:452954105288:inference-profile/global.zai.glm-5.4",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/zai.glm-5.4"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:ap-east-2::foundation-model/zai.glm-5.4"
+      }
+    ],
+    "inferenceProfileId": "global.zai.glm-5.4",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "ap-east-2"
@@ -13190,6 +13399,25 @@
       }
     ],
     "inferenceProfileId": "global.amazon.ergo-1.0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "ap-southeast-1"
+  },
+  {
+    "inferenceProfileName": "Global Z.AI GLM 5.4",
+    "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+    "createdAt": "2026-12-03 19:54:38.720344+00:00",
+    "updatedAt": "2026-12-03 19:54:38.720344+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ap-southeast-1:452954105288:inference-profile/global.zai.glm-5.4",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/zai.glm-5.4"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:ap-southeast-1::foundation-model/zai.glm-5.4"
+      }
+    ],
+    "inferenceProfileId": "global.zai.glm-5.4",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "ap-southeast-1"
@@ -14310,6 +14538,25 @@
       }
     ],
     "inferenceProfileId": "global.amazon.ergo-1.0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "ap-southeast-2"
+  },
+  {
+    "inferenceProfileName": "Global Z.AI GLM 5.4",
+    "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+    "createdAt": "2026-12-03 19:55:08.107713+00:00",
+    "updatedAt": "2026-12-03 19:55:08.107713+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ap-southeast-2:452954105288:inference-profile/global.zai.glm-5.4",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/zai.glm-5.4"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:ap-southeast-2::foundation-model/zai.glm-5.4"
+      }
+    ],
+    "inferenceProfileId": "global.zai.glm-5.4",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "ap-southeast-2"
@@ -15666,6 +15913,25 @@
       }
     ],
     "inferenceProfileId": "global.amazon.ergo-1.0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "eu-central-1"
+  },
+  {
+    "inferenceProfileName": "Global Z.AI GLM 5.4",
+    "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+    "createdAt": "2026-12-03 19:50:42.347479+00:00",
+    "updatedAt": "2026-12-03 19:50:42.347479+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:eu-central-1:452954105288:inference-profile/global.zai.glm-5.4",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/zai.glm-5.4"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:eu-central-1::foundation-model/zai.glm-5.4"
+      }
+    ],
+    "inferenceProfileId": "global.zai.glm-5.4",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "eu-central-1"
@@ -17937,6 +18203,47 @@
     "region": "us-east-1"
   },
   {
+    "inferenceProfileName": "US Z.AI GLM 5.4",
+    "description": "Routes requests to GLM 5.4 in us-east-1, us-east-2, us-west-2.",
+    "createdAt": "2026-12-03 19:51:57.533884+00:00",
+    "updatedAt": "2026-12-03 19:51:57.533884+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:us-east-1:452954105288:inference-profile/us.zai.glm-5.4",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:us-east-1::foundation-model/zai.glm-5.4"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-east-2::foundation-model/zai.glm-5.4"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-west-2::foundation-model/zai.glm-5.4"
+      }
+    ],
+    "inferenceProfileId": "us.zai.glm-5.4",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "us-east-1"
+  },
+  {
+    "inferenceProfileName": "Global Z.AI GLM 5.4",
+    "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+    "createdAt": "2026-12-03 19:51:57.649647+00:00",
+    "updatedAt": "2026-12-03 19:51:57.649647+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:us-east-1:452954105288:inference-profile/global.zai.glm-5.4",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/zai.glm-5.4"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-east-1::foundation-model/zai.glm-5.4"
+      }
+    ],
+    "inferenceProfileId": "global.zai.glm-5.4",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "us-east-1"
+  },
+  {
     "inferenceProfileName": "US Anthropic Claude 3 Haiku",
     "description": "Routes requests to Anthropic Claude 3 Haiku in us-east-1, us-west-2 and us-east-2.",
     "createdAt": "2024-09-30 00:00:00+00:00",
@@ -20199,6 +20506,47 @@
     "region": "us-east-2"
   },
   {
+    "inferenceProfileName": "US Z.AI GLM 5.4",
+    "description": "Routes requests to GLM 5.4 in us-east-1, us-east-2, us-west-2.",
+    "createdAt": "2026-12-03 19:39:10.312439+00:00",
+    "updatedAt": "2026-12-03 19:39:10.312439+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:us-east-2:452954105288:inference-profile/us.zai.glm-5.4",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:us-east-1::foundation-model/zai.glm-5.4"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-east-2::foundation-model/zai.glm-5.4"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-west-2::foundation-model/zai.glm-5.4"
+      }
+    ],
+    "inferenceProfileId": "us.zai.glm-5.4",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "us-east-2"
+  },
+  {
+    "inferenceProfileName": "Global Z.AI GLM 5.4",
+    "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+    "createdAt": "2026-12-03 19:39:10.388899+00:00",
+    "updatedAt": "2026-12-03 19:39:10.388899+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:us-east-2:452954105288:inference-profile/global.zai.glm-5.4",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/zai.glm-5.4"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-east-2::foundation-model/zai.glm-5.4"
+      }
+    ],
+    "inferenceProfileId": "global.zai.glm-5.4",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "us-east-2"
+  },
+  {
     "inferenceProfileName": "US Cohere Embed v4",
     "description": "Routes requests to Embed v4 in us-east-1, us-east-2, us-west-1, us-west-2.",
     "createdAt": "2025-10-01 03:46:44.107705+00:00",
@@ -21963,6 +22311,50 @@
       }
     ],
     "inferenceProfileId": "global.amazon.ergo-1.0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "us-west-1"
+  },
+  {
+    "inferenceProfileName": "US Z.AI GLM 5.4",
+    "description": "Routes requests to GLM 5.4 in us-east-1, us-east-2, us-west-1, us-west-2.",
+    "createdAt": "2026-12-03 19:53:58.698919+00:00",
+    "updatedAt": "2026-12-03 19:53:58.698919+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:us-west-1:452954105288:inference-profile/us.zai.glm-5.4",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:us-east-1::foundation-model/zai.glm-5.4"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-east-2::foundation-model/zai.glm-5.4"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-west-1::foundation-model/zai.glm-5.4"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-west-2::foundation-model/zai.glm-5.4"
+      }
+    ],
+    "inferenceProfileId": "us.zai.glm-5.4",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "us-west-1"
+  },
+  {
+    "inferenceProfileName": "Global Z.AI GLM 5.4",
+    "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+    "createdAt": "2026-12-03 19:53:58.783161+00:00",
+    "updatedAt": "2026-12-03 19:53:58.783161+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:us-west-1:452954105288:inference-profile/global.zai.glm-5.4",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/zai.glm-5.4"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-west-1::foundation-model/zai.glm-5.4"
+      }
+    ],
+    "inferenceProfileId": "global.zai.glm-5.4",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "us-west-1"
@@ -24166,6 +24558,47 @@
       }
     ],
     "inferenceProfileId": "global.anthropic.claude-opus-4-5-20251101-v1:0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "us-west-2"
+  },
+  {
+    "inferenceProfileName": "US Z.AI GLM 5.4",
+    "description": "Routes requests to GLM 5.4 in us-east-1, us-east-2, us-west-2.",
+    "createdAt": "2026-11-18 14:24:47.213209+00:00",
+    "updatedAt": "2026-11-18 14:24:47.213209+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:us-west-2:452954105288:inference-profile/us.zai.glm-5.4",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:us-east-1::foundation-model/zai.glm-5.4"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-east-2::foundation-model/zai.glm-5.4"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-west-2::foundation-model/zai.glm-5.4"
+      }
+    ],
+    "inferenceProfileId": "us.zai.glm-5.4",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "us-west-2"
+  },
+  {
+    "inferenceProfileName": "Global Z.AI GLM 5.4",
+    "description": "Routes requests to GLM 5.4 globally across all supported AWS Regions.",
+    "createdAt": "2026-11-18 14:24:47.295271+00:00",
+    "updatedAt": "2026-11-18 14:24:47.295271+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:us-west-2:452954105288:inference-profile/global.zai.glm-5.4",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/zai.glm-5.4"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-west-2::foundation-model/zai.glm-5.4"
+      }
+    ],
+    "inferenceProfileId": "global.zai.glm-5.4",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "us-west-2"
