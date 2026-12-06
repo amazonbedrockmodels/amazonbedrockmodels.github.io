@@ -4100,5 +4100,32 @@
       ],
       "mantleRegions": []
     }
+  },
+  "zai-glm-5-4": {
+    "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5-4.html",
+    "title": "GLM 5.4",
+    "metadata": {
+      "modelLaunchDate": "December 4, 2026",
+      "contextWindow": "1M tokens",
+      "maxOutputTokens": "128K tokens",
+      "pricing": {},
+      "apisSupported": {
+        "responses": true,
+        "chatCompletions": true,
+        "invoke": true,
+        "converse": true
+      },
+      "endpointsSupported": {
+        "bedrockRuntime": true,
+        "bedrockMantle": false
+      },
+      "modelIds": [
+        "global.zai.glm-5.4",
+        "reasoning.effort",
+        "us.zai.glm-5.4",
+        "zai.glm-5.4"
+      ],
+      "mantleRegions": []
+    }
   }
 }

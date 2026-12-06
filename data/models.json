@@ -570,7 +570,26 @@
       "us-east-2",
       "us-west-1",
       "us-west-2"
-    ]
+    ],
+    "modelCard": {
+      "modelLaunchDate": "December 4, 2026",
+      "modelEolDate": null,
+      "contextWindow": "1M tokens",
+      "maxOutputTokens": "128K tokens",
+      "apisSupported": {
+        "responses": true,
+        "chatCompletions": true,
+        "invoke": true,
+        "converse": true
+      },
+      "endpointsSupported": {
+        "bedrockRuntime": true,
+        "bedrockMantle": false
+      },
+      "mantleRegions": [],
+      "pricing": {},
+      "modelCardUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5-4.html"
+    }
   },
   {
     "modelArn": "arn:aws:bedrock:ap-south-1::foundation-model/zai.glm-5.3",

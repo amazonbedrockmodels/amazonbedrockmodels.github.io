@@ -1,10 +1,5 @@
 [
   {
-    "id": "zai.glm-5.4",
-    "name": "GLM 5.4",
-    "provider": "Z.AI"
-  },
-  {
     "id": "amazon.ergo-1.0",
     "name": "Ergo 1.0",
     "provider": "Amazon"
