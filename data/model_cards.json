@@ -495,6 +495,7 @@
         "ca.anthropic.claude-sonnet-5-5",
         "eu.anthropic.claude-sonnet-5-5",
         "global.anthropic.claude-sonnet-5-5",
+        "jp.anthropic.claude-sonnet-5-5",
         "us.anthropic.claude-sonnet-5-5"
       ],
       "mantleRegions": [

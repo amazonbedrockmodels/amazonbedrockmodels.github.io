@@ -7280,6 +7280,25 @@
     "region": "ap-northeast-3"
   },
   {
+    "inferenceProfileName": "JP Anthropic Claude Sonnet 5.5",
+    "description": "Routes requests to Claude Sonnet 5.5 in ap-northeast-3, ap-northeast-1.",
+    "createdAt": "2026-12-07 16:26:23.900954+00:00",
+    "updatedAt": "2026-12-07 16:26:23.900954+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ap-northeast-3:452954105288:inference-profile/jp.anthropic.claude-sonnet-5-5",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:ap-northeast-3::foundation-model/anthropic.claude-sonnet-5-5"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:ap-northeast-1::foundation-model/anthropic.claude-sonnet-5-5"
+      }
+    ],
+    "inferenceProfileId": "jp.anthropic.claude-sonnet-5-5",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "ap-northeast-3"
+  },
+  {
     "inferenceProfileName": "APAC Anthropic Claude 3 Sonnet",
     "description": "Routes requests to Anthropic Claude 3 Sonnet in ap-northeast-1, ap-northeast-2, ap-southeast-1, ap-southeast-2 and ap-south-1.",
     "createdAt": "2024-11-01 00:00:00+00:00",
@@ -9383,6 +9402,25 @@
       }
     ],
     "inferenceProfileId": "global.zai.glm-5.4",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "ap-northeast-1"
+  },
+  {
+    "inferenceProfileName": "JP Anthropic Claude Sonnet 5.5",
+    "description": "Routes requests to Claude Sonnet 5.5 in ap-northeast-3, ap-northeast-1.",
+    "createdAt": "2026-12-07 16:26:39.333587+00:00",
+    "updatedAt": "2026-12-07 16:26:39.333587+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ap-northeast-1:452954105288:inference-profile/jp.anthropic.claude-sonnet-5-5",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:ap-northeast-3::foundation-model/anthropic.claude-sonnet-5-5"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:ap-northeast-1::foundation-model/anthropic.claude-sonnet-5-5"
+      }
+    ],
+    "inferenceProfileId": "jp.anthropic.claude-sonnet-5-5",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "ap-northeast-1"
