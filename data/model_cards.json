@@ -1858,6 +1858,7 @@
     "title": "Ministral 14B 3.0",
     "metadata": {
       "modelLaunchDate": "Dec 2, 2025",
+      "modelEolDate": "April 25, 2027",
       "contextWindow": "128K tokens",
       "maxOutputTokens": "8K tokens",
       "pricing": {},
@@ -1895,6 +1896,7 @@
     "title": "Ministral 3 8B",
     "metadata": {
       "modelLaunchDate": "Dec 02, 2025",
+      "modelEolDate": "April 25, 2027",
       "contextWindow": "128K tokens",
       "maxOutputTokens": "8K tokens",
       "pricing": {},
@@ -1932,6 +1934,7 @@
     "title": "Ministral 3B",
     "metadata": {
       "modelLaunchDate": "Dec 2, 2025",
+      "modelEolDate": "April 25, 2027",
       "contextWindow": "128K tokens",
       "maxOutputTokens": "8K tokens",
       "pricing": {},
@@ -2302,6 +2305,7 @@
     "title": "Kimi K2.5",
     "metadata": {
       "modelLaunchDate": "Jan 27, 2026",
+      "modelEolDate": "April 25, 2027",
       "contextWindow": "256K tokens",
       "maxOutputTokens": "16K tokens",
       "pricing": {},
@@ -4045,6 +4049,7 @@
     "title": "GLM 5",
     "metadata": {
       "modelLaunchDate": "Feb 11, 2026",
+      "modelEolDate": "April 25, 2027",
       "contextWindow": "200K tokens",
       "maxOutputTokens": "128K tokens",
       "pricing": {},

@@ -381,7 +381,7 @@
     ],
     "modelCard": {
       "modelLaunchDate": "Jan 27, 2026",
-      "modelEolDate": null,
+      "modelEolDate": "April 25, 2027",
       "contextWindow": "256K tokens",
       "maxOutputTokens": "16K tokens",
       "apisSupported": {
@@ -2303,7 +2303,7 @@
     ],
     "modelCard": {
       "modelLaunchDate": "Dec 2, 2025",
-      "modelEolDate": null,
+      "modelEolDate": "April 25, 2027",
       "contextWindow": "128K tokens",
       "maxOutputTokens": "8K tokens",
       "apisSupported": {
@@ -2487,7 +2487,7 @@
     ],
     "modelCard": {
       "modelLaunchDate": "Dec 02, 2025",
-      "modelEolDate": null,
+      "modelEolDate": "April 25, 2027",
       "contextWindow": "128K tokens",
       "maxOutputTokens": "8K tokens",
       "apisSupported": {
@@ -2614,7 +2614,7 @@
     ],
     "modelCard": {
       "modelLaunchDate": "Feb 11, 2026",
-      "modelEolDate": null,
+      "modelEolDate": "April 25, 2027",
       "contextWindow": "200K tokens",
       "maxOutputTokens": "128K tokens",
       "apisSupported": {
@@ -4185,7 +4185,7 @@
     ],
     "modelCard": {
       "modelLaunchDate": "Dec 2, 2025",
-      "modelEolDate": null,
+      "modelEolDate": "April 25, 2027",
       "contextWindow": "128K tokens",
       "maxOutputTokens": "8K tokens",
       "apisSupported": {
