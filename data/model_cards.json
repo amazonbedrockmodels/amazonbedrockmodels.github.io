@@ -83,6 +83,7 @@
         "config.toml",
         "global.amazon.ergo-1.0",
         "limit.output",
+        "reasoning.effort",
         "us.amazon.ergo-1.0"
       ],
       "mantleRegions": []
