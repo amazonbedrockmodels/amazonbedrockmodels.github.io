@@ -2138,6 +2138,63 @@
     }
   },
   {
+    "modelArn": "arn:aws:bedrock:ap-south-1::foundation-model/openai.gpt-6.3-astra",
+    "modelId": "openai.gpt-6.3-astra",
+    "modelName": "GPT-6.3 Astra",
+    "providerName": "OpenAI",
+    "inputModalities": [
+      "TEXT",
+      "IMAGE"
+    ],
+    "outputModalities": [
+      "TEXT"
+    ],
+    "responseStreamingSupported": true,
+    "customizationsSupported": [],
+    "inferenceTypesSupported": [
+      "INFERENCE_PROFILE"
+    ],
+    "modelLifecycle": {
+      "status": "ACTIVE",
+      "startOfLifeTime": "2026-12-10 10:00:00+00:00"
+    },
+    "regions": [
+      "ap-south-1",
+      "eu-north-1",
+      "eu-west-3",
+      "eu-west-2",
+      "eu-west-1",
+      "ap-northeast-3",
+      "ap-northeast-2",
+      "ap-northeast-1",
+      "ca-central-1",
+      "sa-east-1",
+      "ap-east-2",
+      "ap-southeast-1",
+      "ap-southeast-2",
+      "eu-central-1",
+      "us-east-1",
+      "us-east-2",
+      "us-west-1",
+      "us-west-2"
+    ],
+    "modelCard": {
+      "modelLaunchDate": "December 11, 2026",
+      "modelEolDate": null,
+      "contextWindow": "1,050,000t tokens",
+      "maxOutputTokens": "130,000 tokens",
+      "apisSupported": {},
+      "endpointsSupported": {
+        "bedrockMantle": true
+      },
+      "mantleRegions": [
+        "us-east-1"
+      ],
+      "pricing": {},
+      "modelCardUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-3-astra.html"
+    }
+  },
+  {
     "modelArn": "arn:aws:bedrock:ap-south-1::foundation-model/nvidia.nemotron-super-3-120b",
     "modelId": "nvidia.nemotron-super-3-120b",
     "modelName": "NVIDIA Nemotron 3 Super 120B A12B",
@@ -5802,7 +5859,7 @@
     ],
     "modelCard": {
       "modelLaunchDate": "Mar 21, 2024",
-      "modelEolDate": null,
+      "modelEolDate": "May 9, 2027",
       "contextWindow": null,
       "maxOutputTokens": null,
       "apisSupported": {
@@ -5867,52 +5924,6 @@
     }
   },
   {
-    "modelArn": "arn:aws:bedrock:us-east-1::foundation-model/stability.stable-image-remove-background-v1:0",
-    "modelId": "stability.stable-image-remove-background-v1:0",
-    "modelName": "Stable Image Remove Background",
-    "providerName": "Stability AI",
-    "inputModalities": [
-      "TEXT",
-      "IMAGE"
-    ],
-    "outputModalities": [
-      "IMAGE"
-    ],
-    "responseStreamingSupported": false,
-    "customizationsSupported": [],
-    "inferenceTypesSupported": [
-      "INFERENCE_PROFILE"
-    ],
-    "modelLifecycle": {
-      "status": "ACTIVE",
-      "startOfLifeTime": "2025-09-03 17:00:00+00:00"
-    },
-    "regions": [
-      "us-east-1",
-      "us-east-2",
-      "us-west-2"
-    ],
-    "modelCard": {
-      "modelLaunchDate": "Nov 7, 2024",
-      "modelEolDate": null,
-      "contextWindow": null,
-      "maxOutputTokens": null,
-      "apisSupported": {
-        "responses": false,
-        "chatCompletions": false,
-        "invoke": true,
-        "converse": false
-      },
-      "endpointsSupported": {
-        "bedrockRuntime": true,
-        "bedrockMantle": false
-      },
-      "mantleRegions": [],
-      "pricing": {},
-      "modelCardUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-remove-background.html"
-    }
-  },
-  {
     "modelArn": "arn:aws:bedrock:us-east-1::foundation-model/stability.stable-image-control-sketch-v1:0",
     "modelId": "stability.stable-image-control-sketch-v1:0",
     "modelName": "Stable Image Control Sketch",
@@ -5940,7 +5951,7 @@
     ],
     "modelCard": {
       "modelLaunchDate": "Jul 13, 2023",
-      "modelEolDate": null,
+      "modelEolDate": "May 9, 2027",
       "contextWindow": null,
       "maxOutputTokens": null,
       "apisSupported": {
@@ -5956,53 +5967,6 @@
       "mantleRegions": [],
       "pricing": {},
       "modelCardUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-control-sketch.html"
-    }
-  },
-  {
-    "modelArn": "arn:aws:bedrock:us-east-1::foundation-model/amazon.nova-2-lite-v1:0:256k",
-    "modelId": "amazon.nova-2-lite-v1:0:256k",
-    "modelName": "Nova 2 Lite",
-    "providerName": "Amazon",
-    "inputModalities": [
-      "TEXT",
-      "IMAGE",
-      "VIDEO"
-    ],
-    "outputModalities": [
-      "TEXT"
-    ],
-    "responseStreamingSupported": true,
-    "customizationsSupported": [
-      "FINE_TUNING"
-    ],
-    "inferenceTypesSupported": [
-      "PROVISIONED"
-    ],
-    "modelLifecycle": {
-      "status": "ACTIVE",
-      "startOfLifeTime": "2025-12-02 08:00:00+00:00"
-    },
-    "regions": [
-      "us-east-1"
-    ],
-    "modelCard": {
-      "modelLaunchDate": "Dec 02, 2025",
-      "modelEolDate": null,
-      "contextWindow": "1M tokens",
-      "maxOutputTokens": "64K tokens",
-      "apisSupported": {
-        "responses": false,
-        "chatCompletions": false,
-        "invoke": true,
-        "converse": true
-      },
-      "endpointsSupported": {
-        "bedrockRuntime": true,
-        "bedrockMantle": false
-      },
-      "mantleRegions": [],
-      "pricing": {},
-      "modelCardUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-2-lite.html"
     }
   },
   {
@@ -6033,7 +5997,7 @@
     ],
     "modelCard": {
       "modelLaunchDate": "May 20, 2024",
-      "modelEolDate": null,
+      "modelEolDate": "May 9, 2027",
       "contextWindow": null,
       "maxOutputTokens": null,
       "apisSupported": {
@@ -6079,7 +6043,7 @@
     ],
     "modelCard": {
       "modelLaunchDate": "Aug 19, 2024",
-      "modelEolDate": null,
+      "modelEolDate": "May 9, 2027",
       "contextWindow": null,
       "maxOutputTokens": null,
       "apisSupported": {
@@ -6175,7 +6139,7 @@
     ],
     "modelCard": {
       "modelLaunchDate": "Sep 10, 2024",
-      "modelEolDate": null,
+      "modelEolDate": "May 9, 2027",
       "contextWindow": null,
       "maxOutputTokens": null,
       "apisSupported": {
@@ -6221,7 +6185,7 @@
     ],
     "modelCard": {
       "modelLaunchDate": "May 20, 2024",
-      "modelEolDate": null,
+      "modelEolDate": "May 9, 2027",
       "contextWindow": null,
       "maxOutputTokens": null,
       "apisSupported": {
@@ -6237,6 +6201,280 @@
       "mantleRegions": [],
       "pricing": {},
       "modelCardUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-erase-object.html"
+    }
+  },
+  {
+    "modelArn": "arn:aws:bedrock:us-east-1::foundation-model/anthropic.claude-opus-4-1-20250805-v1:0",
+    "modelId": "anthropic.claude-opus-4-1-20250805-v1:0",
+    "modelName": "Claude Opus 4.1",
+    "providerName": "Anthropic",
+    "inputModalities": [
+      "TEXT",
+      "IMAGE"
+    ],
+    "outputModalities": [
+      "TEXT"
+    ],
+    "responseStreamingSupported": true,
+    "customizationsSupported": [],
+    "inferenceTypesSupported": [
+      "INFERENCE_PROFILE"
+    ],
+    "modelLifecycle": {
+      "status": "LEGACY",
+      "startOfLifeTime": "2025-08-05 00:00:00+00:00",
+      "endOfLifeTime": "2027-01-08 08:00:00+00:00",
+      "legacyTime": "2026-07-08 08:00:00+00:00",
+      "publicExtendedAccessTime": "2026-10-08 08:00:00+00:00"
+    },
+    "regions": [
+      "us-east-1",
+      "us-east-2",
+      "us-west-2"
+    ],
+    "modelCard": {
+      "modelLaunchDate": "Aug 05, 2025",
+      "modelEolDate": "January 8, 2027",
+      "contextWindow": "200K tokens",
+      "maxOutputTokens": "32K tokens",
+      "apisSupported": {},
+      "endpointsSupported": {
+        "bedrockMantle": false
+      },
+      "mantleRegions": [],
+      "pricing": {},
+      "modelCardUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-4-1.html"
+    }
+  },
+  {
+    "modelArn": "arn:aws:bedrock:us-east-1::foundation-model/stability.stable-image-style-guide-v1:0",
+    "modelId": "stability.stable-image-style-guide-v1:0",
+    "modelName": "Stable Image Style Guide",
+    "providerName": "Stability AI",
+    "inputModalities": [
+      "TEXT",
+      "IMAGE"
+    ],
+    "outputModalities": [
+      "IMAGE"
+    ],
+    "responseStreamingSupported": false,
+    "customizationsSupported": [],
+    "inferenceTypesSupported": [
+      "INFERENCE_PROFILE"
+    ],
+    "modelLifecycle": {
+      "status": "ACTIVE",
+      "startOfLifeTime": "2025-09-03 17:00:00+00:00"
+    },
+    "regions": [
+      "us-east-1",
+      "us-east-2",
+      "us-west-2"
+    ],
+    "modelCard": {
+      "modelLaunchDate": null,
+      "modelEolDate": "May 9, 2027",
+      "contextWindow": null,
+      "maxOutputTokens": null,
+      "apisSupported": {
+        "responses": false,
+        "chatCompletions": false,
+        "invoke": true,
+        "converse": false
+      },
+      "endpointsSupported": {
+        "bedrockRuntime": true,
+        "bedrockMantle": false
+      },
+      "mantleRegions": [],
+      "pricing": {},
+      "modelCardUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-style-guide.html"
+    }
+  },
+  {
+    "modelArn": "arn:aws:bedrock:us-east-1::foundation-model/stability.stable-style-transfer-v1:0",
+    "modelId": "stability.stable-style-transfer-v1:0",
+    "modelName": "Stable Image Style Transfer",
+    "providerName": "Stability AI",
+    "inputModalities": [
+      "TEXT",
+      "IMAGE"
+    ],
+    "outputModalities": [
+      "IMAGE"
+    ],
+    "responseStreamingSupported": false,
+    "customizationsSupported": [],
+    "inferenceTypesSupported": [
+      "INFERENCE_PROFILE"
+    ],
+    "modelLifecycle": {
+      "status": "ACTIVE",
+      "startOfLifeTime": "2025-09-03 17:00:00+00:00"
+    },
+    "regions": [
+      "us-east-1",
+      "us-east-2",
+      "us-west-2"
+    ],
+    "modelCard": {
+      "modelLaunchDate": null,
+      "modelEolDate": "May 9, 2027",
+      "contextWindow": null,
+      "maxOutputTokens": null,
+      "apisSupported": {
+        "responses": false,
+        "chatCompletions": false,
+        "invoke": true,
+        "converse": false
+      },
+      "endpointsSupported": {
+        "bedrockRuntime": true,
+        "bedrockMantle": false
+      },
+      "mantleRegions": [],
+      "pricing": {},
+      "modelCardUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-style-transfer.html"
+    }
+  },
+  {
+    "modelArn": "arn:aws:bedrock:us-east-1::foundation-model/stability.stable-image-search-replace-v1:0",
+    "modelId": "stability.stable-image-search-replace-v1:0",
+    "modelName": "Stable Image Search and Replace",
+    "providerName": "Stability AI",
+    "inputModalities": [
+      "TEXT",
+      "IMAGE"
+    ],
+    "outputModalities": [
+      "IMAGE"
+    ],
+    "responseStreamingSupported": false,
+    "customizationsSupported": [],
+    "inferenceTypesSupported": [
+      "INFERENCE_PROFILE"
+    ],
+    "modelLifecycle": {
+      "status": "ACTIVE",
+      "startOfLifeTime": "2025-09-03 17:00:00+00:00"
+    },
+    "regions": [
+      "us-east-1",
+      "us-east-2",
+      "us-west-2"
+    ],
+    "modelCard": {
+      "modelLaunchDate": null,
+      "modelEolDate": "May 9, 2027",
+      "contextWindow": null,
+      "maxOutputTokens": null,
+      "apisSupported": {
+        "responses": false,
+        "chatCompletions": false,
+        "invoke": true,
+        "converse": false
+      },
+      "endpointsSupported": {
+        "bedrockRuntime": true,
+        "bedrockMantle": false
+      },
+      "mantleRegions": [],
+      "pricing": {},
+      "modelCardUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-search-and-replace.html"
+    }
+  },
+  {
+    "modelArn": "arn:aws:bedrock:us-east-1::foundation-model/stability.stable-image-remove-background-v1:0",
+    "modelId": "stability.stable-image-remove-background-v1:0",
+    "modelName": "Stable Image Remove Background",
+    "providerName": "Stability AI",
+    "inputModalities": [
+      "TEXT",
+      "IMAGE"
+    ],
+    "outputModalities": [
+      "IMAGE"
+    ],
+    "responseStreamingSupported": false,
+    "customizationsSupported": [],
+    "inferenceTypesSupported": [
+      "INFERENCE_PROFILE"
+    ],
+    "modelLifecycle": {
+      "status": "ACTIVE",
+      "startOfLifeTime": "2025-09-03 17:00:00+00:00"
+    },
+    "regions": [
+      "us-east-1",
+      "us-east-2",
+      "us-west-2"
+    ],
+    "modelCard": {
+      "modelLaunchDate": "Nov 7, 2024",
+      "modelEolDate": "May 9, 2027",
+      "contextWindow": null,
+      "maxOutputTokens": null,
+      "apisSupported": {
+        "responses": false,
+        "chatCompletions": false,
+        "invoke": true,
+        "converse": false
+      },
+      "endpointsSupported": {
+        "bedrockRuntime": true,
+        "bedrockMantle": false
+      },
+      "mantleRegions": [],
+      "pricing": {},
+      "modelCardUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-remove-background.html"
+    }
+  },
+  {
+    "modelArn": "arn:aws:bedrock:us-east-1::foundation-model/amazon.nova-2-lite-v1:0:256k",
+    "modelId": "amazon.nova-2-lite-v1:0:256k",
+    "modelName": "Nova 2 Lite",
+    "providerName": "Amazon",
+    "inputModalities": [
+      "TEXT",
+      "IMAGE",
+      "VIDEO"
+    ],
+    "outputModalities": [
+      "TEXT"
+    ],
+    "responseStreamingSupported": true,
+    "customizationsSupported": [
+      "FINE_TUNING"
+    ],
+    "inferenceTypesSupported": [
+      "PROVISIONED"
+    ],
+    "modelLifecycle": {
+      "status": "ACTIVE",
+      "startOfLifeTime": "2025-12-02 08:00:00+00:00"
+    },
+    "regions": [
+      "us-east-1"
+    ],
+    "modelCard": {
+      "modelLaunchDate": "Dec 02, 2025",
+      "modelEolDate": null,
+      "contextWindow": "1M tokens",
+      "maxOutputTokens": "64K tokens",
+      "apisSupported": {
+        "responses": false,
+        "chatCompletions": false,
+        "invoke": true,
+        "converse": true
+      },
+      "endpointsSupported": {
+        "bedrockRuntime": true,
+        "bedrockMantle": false
+      },
+      "mantleRegions": [],
+      "pricing": {},
+      "modelCardUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-nova-2-lite.html"
     }
   },
   {
@@ -6267,7 +6505,7 @@
     ],
     "modelCard": {
       "modelLaunchDate": "Apr 30, 2024",
-      "modelEolDate": null,
+      "modelEolDate": "May 9, 2027",
       "contextWindow": null,
       "maxOutputTokens": null,
       "apisSupported": {
@@ -6421,7 +6659,7 @@
     ],
     "modelCard": {
       "modelLaunchDate": "Nov 24, 2022",
-      "modelEolDate": null,
+      "modelEolDate": "May 9, 2027",
       "contextWindow": null,
       "maxOutputTokens": null,
       "apisSupported": {
@@ -6467,7 +6705,7 @@
     ],
     "modelCard": {
       "modelLaunchDate": null,
-      "modelEolDate": null,
+      "modelEolDate": "May 9, 2027",
       "contextWindow": null,
       "maxOutputTokens": null,
       "apisSupported": {
@@ -6483,187 +6721,6 @@
       "mantleRegions": [],
       "pricing": {},
       "modelCardUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-inpaint.html"
-    }
-  },
-  {
-    "modelArn": "arn:aws:bedrock:us-east-1::foundation-model/anthropic.claude-opus-4-1-20250805-v1:0",
-    "modelId": "anthropic.claude-opus-4-1-20250805-v1:0",
-    "modelName": "Claude Opus 4.1",
-    "providerName": "Anthropic",
-    "inputModalities": [
-      "TEXT",
-      "IMAGE"
-    ],
-    "outputModalities": [
-      "TEXT"
-    ],
-    "responseStreamingSupported": true,
-    "customizationsSupported": [],
-    "inferenceTypesSupported": [
-      "INFERENCE_PROFILE"
-    ],
-    "modelLifecycle": {
-      "status": "LEGACY",
-      "startOfLifeTime": "2025-08-05 00:00:00+00:00",
-      "endOfLifeTime": "2027-01-08 08:00:00+00:00",
-      "legacyTime": "2026-07-08 08:00:00+00:00",
-      "publicExtendedAccessTime": "2026-10-08 08:00:00+00:00"
-    },
-    "regions": [
-      "us-east-1",
-      "us-east-2",
-      "us-west-2"
-    ],
-    "modelCard": {
-      "modelLaunchDate": "Aug 05, 2025",
-      "modelEolDate": "January 8, 2027",
-      "contextWindow": "200K tokens",
-      "maxOutputTokens": "32K tokens",
-      "apisSupported": {},
-      "endpointsSupported": {
-        "bedrockMantle": false
-      },
-      "mantleRegions": [],
-      "pricing": {},
-      "modelCardUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-4-1.html"
-    }
-  },
-  {
-    "modelArn": "arn:aws:bedrock:us-east-1::foundation-model/stability.stable-image-style-guide-v1:0",
-    "modelId": "stability.stable-image-style-guide-v1:0",
-    "modelName": "Stable Image Style Guide",
-    "providerName": "Stability AI",
-    "inputModalities": [
-      "TEXT",
-      "IMAGE"
-    ],
-    "outputModalities": [
-      "IMAGE"
-    ],
-    "responseStreamingSupported": false,
-    "customizationsSupported": [],
-    "inferenceTypesSupported": [
-      "INFERENCE_PROFILE"
-    ],
-    "modelLifecycle": {
-      "status": "ACTIVE",
-      "startOfLifeTime": "2025-09-03 17:00:00+00:00"
-    },
-    "regions": [
-      "us-east-1",
-      "us-east-2",
-      "us-west-2"
-    ],
-    "modelCard": {
-      "modelLaunchDate": null,
-      "modelEolDate": null,
-      "contextWindow": null,
-      "maxOutputTokens": null,
-      "apisSupported": {
-        "responses": false,
-        "chatCompletions": false,
-        "invoke": true,
-        "converse": false
-      },
-      "endpointsSupported": {
-        "bedrockRuntime": true,
-        "bedrockMantle": false
-      },
-      "mantleRegions": [],
-      "pricing": {},
-      "modelCardUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-style-guide.html"
-    }
-  },
-  {
-    "modelArn": "arn:aws:bedrock:us-east-1::foundation-model/stability.stable-style-transfer-v1:0",
-    "modelId": "stability.stable-style-transfer-v1:0",
-    "modelName": "Stable Image Style Transfer",
-    "providerName": "Stability AI",
-    "inputModalities": [
-      "TEXT",
-      "IMAGE"
-    ],
-    "outputModalities": [
-      "IMAGE"
-    ],
-    "responseStreamingSupported": false,
-    "customizationsSupported": [],
-    "inferenceTypesSupported": [
-      "INFERENCE_PROFILE"
-    ],
-    "modelLifecycle": {
-      "status": "ACTIVE",
-      "startOfLifeTime": "2025-09-03 17:00:00+00:00"
-    },
-    "regions": [
-      "us-east-1",
-      "us-east-2",
-      "us-west-2"
-    ],
-    "modelCard": {
-      "modelLaunchDate": null,
-      "modelEolDate": null,
-      "contextWindow": null,
-      "maxOutputTokens": null,
-      "apisSupported": {
-        "responses": false,
-        "chatCompletions": false,
-        "invoke": true,
-        "converse": false
-      },
-      "endpointsSupported": {
-        "bedrockRuntime": true,
-        "bedrockMantle": false
-      },
-      "mantleRegions": [],
-      "pricing": {},
-      "modelCardUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-style-transfer.html"
-    }
-  },
-  {
-    "modelArn": "arn:aws:bedrock:us-east-1::foundation-model/stability.stable-image-search-replace-v1:0",
-    "modelId": "stability.stable-image-search-replace-v1:0",
-    "modelName": "Stable Image Search and Replace",
-    "providerName": "Stability AI",
-    "inputModalities": [
-      "TEXT",
-      "IMAGE"
-    ],
-    "outputModalities": [
-      "IMAGE"
-    ],
-    "responseStreamingSupported": false,
-    "customizationsSupported": [],
-    "inferenceTypesSupported": [
-      "INFERENCE_PROFILE"
-    ],
-    "modelLifecycle": {
-      "status": "ACTIVE",
-      "startOfLifeTime": "2025-09-03 17:00:00+00:00"
-    },
-    "regions": [
-      "us-east-1",
-      "us-east-2",
-      "us-west-2"
-    ],
-    "modelCard": {
-      "modelLaunchDate": null,
-      "modelEolDate": null,
-      "contextWindow": null,
-      "maxOutputTokens": null,
-      "apisSupported": {
-        "responses": false,
-        "chatCompletions": false,
-        "invoke": true,
-        "converse": false
-      },
-      "endpointsSupported": {
-        "bedrockRuntime": true,
-        "bedrockMantle": false
-      },
-      "mantleRegions": [],
-      "pricing": {},
-      "modelCardUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-search-and-replace.html"
     }
   },
   {
@@ -7511,7 +7568,7 @@
     ],
     "modelCard": {
       "modelLaunchDate": null,
-      "modelEolDate": null,
+      "modelEolDate": "May 9, 2027",
       "contextWindow": null,
       "maxOutputTokens": null,
       "apisSupported": {
@@ -7555,7 +7612,7 @@
     ],
     "modelCard": {
       "modelLaunchDate": null,
-      "modelEolDate": null,
+      "modelEolDate": "May 9, 2027",
       "contextWindow": null,
       "maxOutputTokens": null,
       "apisSupported": {
@@ -7599,7 +7656,7 @@
     ],
     "modelCard": {
       "modelLaunchDate": null,
-      "modelEolDate": null,
+      "modelEolDate": "May 9, 2027",
       "contextWindow": null,
       "maxOutputTokens": null,
       "apisSupported": {

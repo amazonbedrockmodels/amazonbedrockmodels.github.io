@@ -529,6 +529,12 @@
       "us-east-1"
     ]
   },
+  "openai.gpt-6.3-astra": {
+    "created": 1796774400,
+    "regions": [
+      "us-east-1"
+    ]
+  },
   "openai.gpt-oss-120b": {
     "created": 1764460800,
     "regions": [

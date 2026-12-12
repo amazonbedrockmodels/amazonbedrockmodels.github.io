@@ -2528,6 +2528,31 @@
       "mantleCreated": 1768780800
     }
   },
+  "openai-gpt-6-3-astra": {
+    "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-3-astra.html",
+    "title": "GPT-6.3 Astra",
+    "metadata": {
+      "modelLaunchDate": "December 11, 2026",
+      "contextWindow": "1,050,000t tokens",
+      "maxOutputTokens": "130,000 tokens",
+      "pricing": {},
+      "apisSupported": {},
+      "endpointsSupported": {
+        "bedrockMantle": true
+      },
+      "modelIds": [
+        "global.openai.gpt-6.3-astra",
+        "openai.gpt-6.3-astra",
+        "text.format",
+        "text.format.type",
+        "us.openai.gpt-6.3-astra"
+      ],
+      "mantleRegions": [
+        "us-east-1"
+      ],
+      "mantleCreated": 1796774400
+    }
+  },
   "openai-gpt-6-2-astra": {
     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-2-astra.html",
     "title": "GPT-6.2 Astra",
@@ -3344,6 +3369,7 @@
     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-ultra-1-0.html",
     "title": "Stable Image Ultra 1.0",
     "metadata": {
+      "modelEolDate": "May 9, 2027",
       "pricing": {},
       "apisSupported": {
         "responses": false,
@@ -3365,6 +3391,7 @@
     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-core-1-0.html",
     "title": "Stable Image Core 1.0",
     "metadata": {
+      "modelEolDate": "May 9, 2027",
       "pricing": {},
       "apisSupported": {
         "responses": false,
@@ -3386,6 +3413,7 @@
     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-diffusion-3-5-large.html",
     "title": "Stable Diffusion 3.5 Large",
     "metadata": {
+      "modelEolDate": "May 9, 2027",
       "pricing": {},
       "apisSupported": {
         "responses": false,
@@ -3408,6 +3436,7 @@
     "title": "Stable Image Remove Background",
     "metadata": {
       "modelLaunchDate": "Nov 7, 2024",
+      "modelEolDate": "May 9, 2027",
       "pricing": {},
       "apisSupported": {
         "responses": false,
@@ -3430,6 +3459,7 @@
     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-search-and-replace.html",
     "title": "Stable Image Search and Replace",
     "metadata": {
+      "modelEolDate": "May 9, 2027",
       "pricing": {},
       "apisSupported": {
         "responses": false,
@@ -3452,6 +3482,7 @@
     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-style-guide.html",
     "title": "Stable Image Style Guide",
     "metadata": {
+      "modelEolDate": "May 9, 2027",
       "pricing": {},
       "apisSupported": {
         "responses": false,
@@ -3474,6 +3505,7 @@
     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-style-transfer.html",
     "title": "Stable Image Style Transfer",
     "metadata": {
+      "modelEolDate": "May 9, 2027",
       "pricing": {},
       "apisSupported": {
         "responses": false,
@@ -3497,6 +3529,7 @@
     "title": "Stable Image Fast Upscale",
     "metadata": {
       "modelLaunchDate": "Sep 10, 2024",
+      "modelEolDate": "May 9, 2027",
       "pricing": {},
       "apisSupported": {
         "responses": false,
@@ -3520,6 +3553,7 @@
     "title": "Stable Image Search and Recolor",
     "metadata": {
       "modelLaunchDate": "Aug 19, 2024",
+      "modelEolDate": "May 9, 2027",
       "pricing": {},
       "apisSupported": {
         "responses": false,
@@ -3543,6 +3577,7 @@
     "title": "Stable Image Conservative Upscale",
     "metadata": {
       "modelLaunchDate": "May 20, 2024",
+      "modelEolDate": "May 9, 2027",
       "pricing": {},
       "apisSupported": {
         "responses": false,
@@ -3566,6 +3601,7 @@
     "title": "Stable Image Erase Object",
     "metadata": {
       "modelLaunchDate": "May 20, 2024",
+      "modelEolDate": "May 9, 2027",
       "pricing": {},
       "apisSupported": {
         "responses": false,
@@ -3589,6 +3625,7 @@
     "title": "Stable Image Control Structure",
     "metadata": {
       "modelLaunchDate": "Apr 30, 2024",
+      "modelEolDate": "May 9, 2027",
       "pricing": {},
       "apisSupported": {
         "responses": false,
@@ -3612,6 +3649,7 @@
     "title": "Stable Image Creative Upscale",
     "metadata": {
       "modelLaunchDate": "Mar 21, 2024",
+      "modelEolDate": "May 9, 2027",
       "pricing": {},
       "apisSupported": {
         "responses": false,
@@ -3635,6 +3673,7 @@
     "title": "Stable Image Control Sketch",
     "metadata": {
       "modelLaunchDate": "Jul 13, 2023",
+      "modelEolDate": "May 9, 2027",
       "pricing": {},
       "apisSupported": {
         "responses": false,
@@ -3658,6 +3697,7 @@
     "title": "Stable Image Outpaint",
     "metadata": {
       "modelLaunchDate": "Nov 24, 2022",
+      "modelEolDate": "May 9, 2027",
       "pricing": {},
       "apisSupported": {
         "responses": false,
@@ -3680,6 +3720,7 @@
     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-stability-ai-stable-image-inpaint.html",
     "title": "Stable Image Inpaint",
     "metadata": {
+      "modelEolDate": "May 9, 2027",
       "pricing": {},
       "apisSupported": {
         "responses": false,
@@ -3909,6 +3950,8 @@
       },
       "modelIds": [
         "global.xai.grok-4.7",
+        "reasoning.summary",
+        "response.reasoning_summary_text.delta",
         "us.xai.grok-4.7",
         "xai.grok-4.7"
       ],
@@ -3934,6 +3977,8 @@
       },
       "modelIds": [
         "global.xai.grok-4.6",
+        "reasoning.summary",
+        "response.reasoning_summary_text.delta",
         "us.xai.grok-4.6",
         "xai.grok-4.6"
       ],

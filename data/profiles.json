@@ -93,25 +93,6 @@
     "region": "ap-south-1"
   },
   {
-    "inferenceProfileName": "Global Cohere Embed v4",
-    "description": "Routes requests to Embed v4 globally across all supported AWS Regions.",
-    "createdAt": "2025-10-01 03:35:10+00:00",
-    "updatedAt": "2025-10-01 03:35:10+00:00",
-    "inferenceProfileArn": "arn:aws:bedrock:ap-south-1:452954105288:inference-profile/global.cohere.embed-v4:0",
-    "models": [
-      {
-        "modelArn": "arn:aws:bedrock:::foundation-model/cohere.embed-v4:0"
-      },
-      {
-        "modelArn": "arn:aws:bedrock:ap-south-1::foundation-model/cohere.embed-v4:0"
-      }
-    ],
-    "inferenceProfileId": "global.cohere.embed-v4:0",
-    "status": "ACTIVE",
-    "type": "SYSTEM_DEFINED",
-    "region": "ap-south-1"
-  },
-  {
     "inferenceProfileName": "GLOBAL TwelveLabs Pegasus v1.2",
     "description": "Routes requests to Pegasus v1.2 globally across all supported AWS Regions.",
     "createdAt": "2025-11-20 00:18:50.371942+00:00",
@@ -948,6 +929,44 @@
     "region": "ap-south-1"
   },
   {
+    "inferenceProfileName": "Global OpenAI GPT-6.3 Astra",
+    "description": "Routes requests to GPT-6.3 Astra globally across all supported AWS Regions.",
+    "createdAt": "2026-12-11 18:45:13.665654+00:00",
+    "updatedAt": "2026-12-11 18:45:13.665654+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ap-south-1:452954105288:inference-profile/global.openai.gpt-6.3-astra",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/openai.gpt-6.3-astra"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:ap-south-1::foundation-model/openai.gpt-6.3-astra"
+      }
+    ],
+    "inferenceProfileId": "global.openai.gpt-6.3-astra",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "ap-south-1"
+  },
+  {
+    "inferenceProfileName": "Global Cohere Embed v4",
+    "description": "Routes requests to Cohere Embed v4 globally across all supported AWS Regions.",
+    "createdAt": "2025-10-01 03:35:10+00:00",
+    "updatedAt": "2026-12-12 06:19:03.669974+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ap-south-1:452954105288:inference-profile/global.cohere.embed-v4:0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/cohere.embed-v4:0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:ap-south-1::foundation-model/cohere.embed-v4:0"
+      }
+    ],
+    "inferenceProfileId": "global.cohere.embed-v4:0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "ap-south-1"
+  },
+  {
     "inferenceProfileName": "EU Nova Micro",
     "description": "Routes requests to Nova Micro in eu-central-1, eu-north-1, eu-west-1 and eu-west-3.",
     "createdAt": "2025-02-17 14:00:00+00:00",
@@ -1074,25 +1093,6 @@
       }
     ],
     "inferenceProfileId": "eu.cohere.embed-v4:0",
-    "status": "ACTIVE",
-    "type": "SYSTEM_DEFINED",
-    "region": "eu-north-1"
-  },
-  {
-    "inferenceProfileName": "Global Cohere Embed v4",
-    "description": "Routes requests to Embed v4 globally across all supported AWS Regions.",
-    "createdAt": "2025-10-01 02:52:12+00:00",
-    "updatedAt": "2025-10-01 02:52:12+00:00",
-    "inferenceProfileArn": "arn:aws:bedrock:eu-north-1:452954105288:inference-profile/global.cohere.embed-v4:0",
-    "models": [
-      {
-        "modelArn": "arn:aws:bedrock:::foundation-model/cohere.embed-v4:0"
-      },
-      {
-        "modelArn": "arn:aws:bedrock:eu-north-1::foundation-model/cohere.embed-v4:0"
-      }
-    ],
-    "inferenceProfileId": "global.cohere.embed-v4:0",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "eu-north-1"
@@ -2235,6 +2235,44 @@
     "region": "eu-north-1"
   },
   {
+    "inferenceProfileName": "Global OpenAI GPT-6.3 Astra",
+    "description": "Routes requests to GPT-6.3 Astra globally across all supported AWS Regions.",
+    "createdAt": "2026-12-10 20:37:50.036887+00:00",
+    "updatedAt": "2026-12-10 20:37:50.036887+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:eu-north-1:452954105288:inference-profile/global.openai.gpt-6.3-astra",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/openai.gpt-6.3-astra"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:eu-north-1::foundation-model/openai.gpt-6.3-astra"
+      }
+    ],
+    "inferenceProfileId": "global.openai.gpt-6.3-astra",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "eu-north-1"
+  },
+  {
+    "inferenceProfileName": "Global Cohere Embed v4",
+    "description": "Routes requests to Cohere Embed v4 globally across all supported AWS Regions.",
+    "createdAt": "2025-10-01 02:52:12+00:00",
+    "updatedAt": "2026-12-12 06:20:13.190942+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:eu-north-1:452954105288:inference-profile/global.cohere.embed-v4:0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/cohere.embed-v4:0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:eu-north-1::foundation-model/cohere.embed-v4:0"
+      }
+    ],
+    "inferenceProfileId": "global.cohere.embed-v4:0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "eu-north-1"
+  },
+  {
     "inferenceProfileName": "EU Nova Micro",
     "description": "Routes requests to Nova Micro in eu-west-3, eu-west-1, eu-central-1 and eu-north-1.",
     "createdAt": "2025-02-17 10:00:00+00:00",
@@ -2361,25 +2399,6 @@
       }
     ],
     "inferenceProfileId": "eu.cohere.embed-v4:0",
-    "status": "ACTIVE",
-    "type": "SYSTEM_DEFINED",
-    "region": "eu-west-3"
-  },
-  {
-    "inferenceProfileName": "Global Cohere Embed v4",
-    "description": "Routes requests to Embed v4 globally across all supported AWS Regions.",
-    "createdAt": "2025-10-01 02:58:39+00:00",
-    "updatedAt": "2025-10-01 02:58:39+00:00",
-    "inferenceProfileArn": "arn:aws:bedrock:eu-west-3:452954105288:inference-profile/global.cohere.embed-v4:0",
-    "models": [
-      {
-        "modelArn": "arn:aws:bedrock:::foundation-model/cohere.embed-v4:0"
-      },
-      {
-        "modelArn": "arn:aws:bedrock:eu-west-3::foundation-model/cohere.embed-v4:0"
-      }
-    ],
-    "inferenceProfileId": "global.cohere.embed-v4:0",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "eu-west-3"
@@ -3522,23 +3541,42 @@
     "region": "eu-west-3"
   },
   {
+    "inferenceProfileName": "Global OpenAI GPT-6.3 Astra",
+    "description": "Routes requests to GPT-6.3 Astra globally across all supported AWS Regions.",
+    "createdAt": "2026-12-11 18:45:01.394658+00:00",
+    "updatedAt": "2026-12-11 18:45:01.394658+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:eu-west-3:452954105288:inference-profile/global.openai.gpt-6.3-astra",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/openai.gpt-6.3-astra"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:eu-west-3::foundation-model/openai.gpt-6.3-astra"
+      }
+    ],
+    "inferenceProfileId": "global.openai.gpt-6.3-astra",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "eu-west-3"
+  },
+  {
     "inferenceProfileName": "Global Cohere Embed v4",
-    "description": "Routes requests to Embed v4 globally across all supported AWS Regions.",
-    "createdAt": "2025-10-01 03:42:03+00:00",
-    "updatedAt": "2025-10-01 03:42:03+00:00",
-    "inferenceProfileArn": "arn:aws:bedrock:eu-west-2:452954105288:inference-profile/global.cohere.embed-v4:0",
+    "description": "Routes requests to Cohere Embed v4 globally across all supported AWS Regions.",
+    "createdAt": "2025-10-01 02:58:39+00:00",
+    "updatedAt": "2026-12-12 06:20:05.675063+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:eu-west-3:452954105288:inference-profile/global.cohere.embed-v4:0",
     "models": [
       {
         "modelArn": "arn:aws:bedrock:::foundation-model/cohere.embed-v4:0"
       },
       {
-        "modelArn": "arn:aws:bedrock:eu-west-2::foundation-model/cohere.embed-v4:0"
+        "modelArn": "arn:aws:bedrock:eu-west-3::foundation-model/cohere.embed-v4:0"
       }
     ],
     "inferenceProfileId": "global.cohere.embed-v4:0",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
-    "region": "eu-west-2"
+    "region": "eu-west-3"
   },
   {
     "inferenceProfileName": "EU TwelveLabs Pegasus v1.2",
@@ -4720,6 +4758,44 @@
     "region": "eu-west-2"
   },
   {
+    "inferenceProfileName": "Global OpenAI GPT-6.3 Astra",
+    "description": "Routes requests to GPT-6.3 Astra globally across all supported AWS Regions.",
+    "createdAt": "2026-12-11 18:51:37.433909+00:00",
+    "updatedAt": "2026-12-11 18:51:37.433909+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:eu-west-2:452954105288:inference-profile/global.openai.gpt-6.3-astra",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/openai.gpt-6.3-astra"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:eu-west-2::foundation-model/openai.gpt-6.3-astra"
+      }
+    ],
+    "inferenceProfileId": "global.openai.gpt-6.3-astra",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "eu-west-2"
+  },
+  {
+    "inferenceProfileName": "Global Cohere Embed v4",
+    "description": "Routes requests to Cohere Embed v4 globally across all supported AWS Regions.",
+    "createdAt": "2025-10-01 03:42:03+00:00",
+    "updatedAt": "2026-12-12 06:17:26.439166+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:eu-west-2:452954105288:inference-profile/global.cohere.embed-v4:0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/cohere.embed-v4:0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:eu-west-2::foundation-model/cohere.embed-v4:0"
+      }
+    ],
+    "inferenceProfileId": "global.cohere.embed-v4:0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "eu-west-2"
+  },
+  {
     "inferenceProfileName": "EU Nova Micro",
     "description": "Routes requests to Nova Micro in eu-west-3, eu-west-1, eu-central-1 and eu-north-1.",
     "createdAt": "2025-02-17 20:00:00+00:00",
@@ -4908,25 +4984,6 @@
       }
     ],
     "inferenceProfileId": "eu.cohere.embed-v4:0",
-    "status": "ACTIVE",
-    "type": "SYSTEM_DEFINED",
-    "region": "eu-west-1"
-  },
-  {
-    "inferenceProfileName": "Global Cohere Embed v4",
-    "description": "Routes requests to Embed v4 globally across all supported AWS Regions.",
-    "createdAt": "2025-10-01 02:44:04+00:00",
-    "updatedAt": "2025-10-01 02:44:04+00:00",
-    "inferenceProfileArn": "arn:aws:bedrock:eu-west-1:452954105288:inference-profile/global.cohere.embed-v4:0",
-    "models": [
-      {
-        "modelArn": "arn:aws:bedrock:::foundation-model/cohere.embed-v4:0"
-      },
-      {
-        "modelArn": "arn:aws:bedrock:eu-west-1::foundation-model/cohere.embed-v4:0"
-      }
-    ],
-    "inferenceProfileId": "global.cohere.embed-v4:0",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "eu-west-1"
@@ -6069,6 +6126,44 @@
     "region": "eu-west-1"
   },
   {
+    "inferenceProfileName": "Global OpenAI GPT-6.3 Astra",
+    "description": "Routes requests to GPT-6.3 Astra globally across all supported AWS Regions.",
+    "createdAt": "2026-12-11 18:47:23.133276+00:00",
+    "updatedAt": "2026-12-11 18:47:23.133276+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:eu-west-1:452954105288:inference-profile/global.openai.gpt-6.3-astra",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/openai.gpt-6.3-astra"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:eu-west-1::foundation-model/openai.gpt-6.3-astra"
+      }
+    ],
+    "inferenceProfileId": "global.openai.gpt-6.3-astra",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "eu-west-1"
+  },
+  {
+    "inferenceProfileName": "Global Cohere Embed v4",
+    "description": "Routes requests to Cohere Embed v4 globally across all supported AWS Regions.",
+    "createdAt": "2025-10-01 02:44:04+00:00",
+    "updatedAt": "2026-12-12 06:17:47.759579+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:eu-west-1:452954105288:inference-profile/global.cohere.embed-v4:0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/cohere.embed-v4:0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:eu-west-1::foundation-model/cohere.embed-v4:0"
+      }
+    ],
+    "inferenceProfileId": "global.cohere.embed-v4:0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "eu-west-1"
+  },
+  {
     "inferenceProfileName": "JP Anthropic Claude Sonnet 4.5",
     "description": "Routes requests to Claude Sonnet 4.5 in ap-northeast-3, ap-northeast-1.",
     "createdAt": "2025-09-27 03:22:27.207847+00:00",
@@ -6083,25 +6178,6 @@
       }
     ],
     "inferenceProfileId": "jp.anthropic.claude-sonnet-4-5-20250929-v1:0",
-    "status": "ACTIVE",
-    "type": "SYSTEM_DEFINED",
-    "region": "ap-northeast-3"
-  },
-  {
-    "inferenceProfileName": "Global Cohere Embed v4",
-    "description": "Routes requests to Embed v4 globally across all supported AWS Regions.",
-    "createdAt": "2025-10-01 03:40:27+00:00",
-    "updatedAt": "2025-10-01 03:40:27+00:00",
-    "inferenceProfileArn": "arn:aws:bedrock:ap-northeast-3:452954105288:inference-profile/global.cohere.embed-v4:0",
-    "models": [
-      {
-        "modelArn": "arn:aws:bedrock:::foundation-model/cohere.embed-v4:0"
-      },
-      {
-        "modelArn": "arn:aws:bedrock:ap-northeast-3::foundation-model/cohere.embed-v4:0"
-      }
-    ],
-    "inferenceProfileId": "global.cohere.embed-v4:0",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "ap-northeast-3"
@@ -6924,6 +7000,44 @@
     "region": "ap-northeast-3"
   },
   {
+    "inferenceProfileName": "Global OpenAI GPT-6.3 Astra",
+    "description": "Routes requests to GPT-6.3 Astra globally across all supported AWS Regions.",
+    "createdAt": "2026-12-11 18:50:40.886360+00:00",
+    "updatedAt": "2026-12-11 18:50:40.886360+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ap-northeast-3:452954105288:inference-profile/global.openai.gpt-6.3-astra",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/openai.gpt-6.3-astra"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:ap-northeast-3::foundation-model/openai.gpt-6.3-astra"
+      }
+    ],
+    "inferenceProfileId": "global.openai.gpt-6.3-astra",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "ap-northeast-3"
+  },
+  {
+    "inferenceProfileName": "Global Cohere Embed v4",
+    "description": "Routes requests to Cohere Embed v4 globally across all supported AWS Regions.",
+    "createdAt": "2025-10-01 03:40:27+00:00",
+    "updatedAt": "2026-12-12 06:19:47.549822+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ap-northeast-3:452954105288:inference-profile/global.cohere.embed-v4:0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/cohere.embed-v4:0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:ap-northeast-3::foundation-model/cohere.embed-v4:0"
+      }
+    ],
+    "inferenceProfileId": "global.cohere.embed-v4:0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "ap-northeast-3"
+  },
+  {
     "inferenceProfileName": "APAC Nova Micro",
     "description": "Routes requests to Nova Micro in ap-southeast-2, ap-northeast-1, ap-south-1, ap-northeast-2, ap-southeast-1 and ap-northeast-3.",
     "createdAt": "2025-02-17 10:00:00+00:00",
@@ -7089,25 +7203,6 @@
       }
     ],
     "inferenceProfileId": "apac.twelvelabs.marengo-embed-2-7-v1:0",
-    "status": "ACTIVE",
-    "type": "SYSTEM_DEFINED",
-    "region": "ap-northeast-2"
-  },
-  {
-    "inferenceProfileName": "Global Cohere Embed v4",
-    "description": "Routes requests to Embed v4 globally across all supported AWS Regions.",
-    "createdAt": "2025-10-01 03:36:55+00:00",
-    "updatedAt": "2025-10-01 03:36:55+00:00",
-    "inferenceProfileArn": "arn:aws:bedrock:ap-northeast-2:452954105288:inference-profile/global.cohere.embed-v4:0",
-    "models": [
-      {
-        "modelArn": "arn:aws:bedrock:::foundation-model/cohere.embed-v4:0"
-      },
-      {
-        "modelArn": "arn:aws:bedrock:ap-northeast-2::foundation-model/cohere.embed-v4:0"
-      }
-    ],
-    "inferenceProfileId": "global.cohere.embed-v4:0",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "ap-northeast-2"
@@ -7816,6 +7911,44 @@
     "region": "ap-northeast-2"
   },
   {
+    "inferenceProfileName": "Global OpenAI GPT-6.3 Astra",
+    "description": "Routes requests to GPT-6.3 Astra globally across all supported AWS Regions.",
+    "createdAt": "2026-12-11 18:49:31.938355+00:00",
+    "updatedAt": "2026-12-11 18:49:31.938355+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ap-northeast-2:452954105288:inference-profile/global.openai.gpt-6.3-astra",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/openai.gpt-6.3-astra"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:ap-northeast-2::foundation-model/openai.gpt-6.3-astra"
+      }
+    ],
+    "inferenceProfileId": "global.openai.gpt-6.3-astra",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "ap-northeast-2"
+  },
+  {
+    "inferenceProfileName": "Global Cohere Embed v4",
+    "description": "Routes requests to Cohere Embed v4 globally across all supported AWS Regions.",
+    "createdAt": "2025-10-01 03:36:55+00:00",
+    "updatedAt": "2026-12-12 06:18:19.722856+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ap-northeast-2:452954105288:inference-profile/global.cohere.embed-v4:0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/cohere.embed-v4:0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:ap-northeast-2::foundation-model/cohere.embed-v4:0"
+      }
+    ],
+    "inferenceProfileId": "global.cohere.embed-v4:0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "ap-northeast-2"
+  },
+  {
     "inferenceProfileName": "APAC Nova Micro",
     "description": "Routes requests to Nova Micro in ap-southeast-2, ap-northeast-1, ap-south-1, ap-northeast-2, ap-southeast-1 and ap-northeast-3.",
     "createdAt": "2025-02-22 10:00:00+00:00",
@@ -7923,25 +8056,6 @@
       }
     ],
     "inferenceProfileId": "jp.anthropic.claude-sonnet-4-5-20250929-v1:0",
-    "status": "ACTIVE",
-    "type": "SYSTEM_DEFINED",
-    "region": "ap-northeast-1"
-  },
-  {
-    "inferenceProfileName": "Global Cohere Embed v4",
-    "description": "Routes requests to Embed v4 globally across all supported AWS Regions.",
-    "createdAt": "2025-10-01 01:19:51+00:00",
-    "updatedAt": "2025-10-01 01:19:51+00:00",
-    "inferenceProfileArn": "arn:aws:bedrock:ap-northeast-1:452954105288:inference-profile/global.cohere.embed-v4:0",
-    "models": [
-      {
-        "modelArn": "arn:aws:bedrock:::foundation-model/cohere.embed-v4:0"
-      },
-      {
-        "modelArn": "arn:aws:bedrock:ap-northeast-1::foundation-model/cohere.embed-v4:0"
-      }
-    ],
-    "inferenceProfileId": "global.cohere.embed-v4:0",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "ap-northeast-1"
@@ -8802,6 +8916,44 @@
     "region": "ap-northeast-1"
   },
   {
+    "inferenceProfileName": "Global OpenAI GPT-6.3 Astra",
+    "description": "Routes requests to GPT-6.3 Astra globally across all supported AWS Regions.",
+    "createdAt": "2026-12-11 18:52:58.057805+00:00",
+    "updatedAt": "2026-12-11 18:52:58.057805+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ap-northeast-1:452954105288:inference-profile/global.openai.gpt-6.3-astra",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/openai.gpt-6.3-astra"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:ap-northeast-1::foundation-model/openai.gpt-6.3-astra"
+      }
+    ],
+    "inferenceProfileId": "global.openai.gpt-6.3-astra",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "ap-northeast-1"
+  },
+  {
+    "inferenceProfileName": "Global Cohere Embed v4",
+    "description": "Routes requests to Cohere Embed v4 globally across all supported AWS Regions.",
+    "createdAt": "2025-10-01 01:19:51+00:00",
+    "updatedAt": "2026-12-12 06:18:45.203829+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ap-northeast-1:452954105288:inference-profile/global.cohere.embed-v4:0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/cohere.embed-v4:0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:ap-northeast-1::foundation-model/cohere.embed-v4:0"
+      }
+    ],
+    "inferenceProfileId": "global.cohere.embed-v4:0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "ap-northeast-1"
+  },
+  {
     "inferenceProfileName": "CA Nova Lite",
     "description": "Routes requests to Nova Lite in ca-central-1 and ca-west-1.",
     "createdAt": "2025-09-25 00:00:00+00:00",
@@ -8816,25 +8968,6 @@
       }
     ],
     "inferenceProfileId": "ca.amazon.nova-lite-v1:0",
-    "status": "ACTIVE",
-    "type": "SYSTEM_DEFINED",
-    "region": "ca-central-1"
-  },
-  {
-    "inferenceProfileName": "Global Cohere Embed v4",
-    "description": "Routes requests to Embed v4 globally across all supported AWS Regions.",
-    "createdAt": "2025-10-01 03:51:47+00:00",
-    "updatedAt": "2025-10-01 03:51:47+00:00",
-    "inferenceProfileArn": "arn:aws:bedrock:ca-central-1:452954105288:inference-profile/global.cohere.embed-v4:0",
-    "models": [
-      {
-        "modelArn": "arn:aws:bedrock:::foundation-model/cohere.embed-v4:0"
-      },
-      {
-        "modelArn": "arn:aws:bedrock:ca-central-1::foundation-model/cohere.embed-v4:0"
-      }
-    ],
-    "inferenceProfileId": "global.cohere.embed-v4:0",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "ca-central-1"
@@ -10372,23 +10505,67 @@
     "region": "ca-central-1"
   },
   {
+    "inferenceProfileName": "US OpenAI GPT-6.3 Astra",
+    "description": "Routes requests to GPT-6.3 Astra in us-east-1, us-east-2, ca-central-1, us-west-2.",
+    "createdAt": "2026-12-11 18:57:03.692601+00:00",
+    "updatedAt": "2026-12-11 18:57:03.692601+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ca-central-1:452954105288:inference-profile/us.openai.gpt-6.3-astra",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:us-east-1::foundation-model/openai.gpt-6.3-astra"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-east-2::foundation-model/openai.gpt-6.3-astra"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:ca-central-1::foundation-model/openai.gpt-6.3-astra"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-west-2::foundation-model/openai.gpt-6.3-astra"
+      }
+    ],
+    "inferenceProfileId": "us.openai.gpt-6.3-astra",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "ca-central-1"
+  },
+  {
+    "inferenceProfileName": "Global OpenAI GPT-6.3 Astra",
+    "description": "Routes requests to GPT-6.3 Astra globally across all supported AWS Regions.",
+    "createdAt": "2026-12-11 18:57:03.774183+00:00",
+    "updatedAt": "2026-12-11 18:57:03.774183+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ca-central-1:452954105288:inference-profile/global.openai.gpt-6.3-astra",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/openai.gpt-6.3-astra"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:ca-central-1::foundation-model/openai.gpt-6.3-astra"
+      }
+    ],
+    "inferenceProfileId": "global.openai.gpt-6.3-astra",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "ca-central-1"
+  },
+  {
     "inferenceProfileName": "Global Cohere Embed v4",
-    "description": "Routes requests to Embed v4 globally across all supported AWS Regions.",
-    "createdAt": "2025-10-01 03:38:35+00:00",
-    "updatedAt": "2025-10-01 03:38:35+00:00",
-    "inferenceProfileArn": "arn:aws:bedrock:sa-east-1:452954105288:inference-profile/global.cohere.embed-v4:0",
+    "description": "Routes requests to Cohere Embed v4 globally across all supported AWS Regions.",
+    "createdAt": "2025-10-01 03:51:47+00:00",
+    "updatedAt": "2026-12-12 06:18:01.747684+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ca-central-1:452954105288:inference-profile/global.cohere.embed-v4:0",
     "models": [
       {
         "modelArn": "arn:aws:bedrock:::foundation-model/cohere.embed-v4:0"
       },
       {
-        "modelArn": "arn:aws:bedrock:sa-east-1::foundation-model/cohere.embed-v4:0"
+        "modelArn": "arn:aws:bedrock:ca-central-1::foundation-model/cohere.embed-v4:0"
       }
     ],
     "inferenceProfileId": "global.cohere.embed-v4:0",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
-    "region": "sa-east-1"
+    "region": "ca-central-1"
   },
   {
     "inferenceProfileName": "GLOBAL TwelveLabs Pegasus v1.2",
@@ -11070,6 +11247,44 @@
       }
     ],
     "inferenceProfileId": "global.zai.glm-5.4",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "sa-east-1"
+  },
+  {
+    "inferenceProfileName": "Global OpenAI GPT-6.3 Astra",
+    "description": "Routes requests to GPT-6.3 Astra globally across all supported AWS Regions.",
+    "createdAt": "2026-12-11 18:49:01.840902+00:00",
+    "updatedAt": "2026-12-11 18:49:01.840902+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:sa-east-1:452954105288:inference-profile/global.openai.gpt-6.3-astra",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/openai.gpt-6.3-astra"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:sa-east-1::foundation-model/openai.gpt-6.3-astra"
+      }
+    ],
+    "inferenceProfileId": "global.openai.gpt-6.3-astra",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "sa-east-1"
+  },
+  {
+    "inferenceProfileName": "Global Cohere Embed v4",
+    "description": "Routes requests to Cohere Embed v4 globally across all supported AWS Regions.",
+    "createdAt": "2025-10-01 03:38:35+00:00",
+    "updatedAt": "2026-12-12 06:20:21.819840+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:sa-east-1:452954105288:inference-profile/global.cohere.embed-v4:0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/cohere.embed-v4:0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:sa-east-1::foundation-model/cohere.embed-v4:0"
+      }
+    ],
+    "inferenceProfileId": "global.cohere.embed-v4:0",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "sa-east-1"
@@ -11907,6 +12122,25 @@
     "region": "ap-east-2"
   },
   {
+    "inferenceProfileName": "Global OpenAI GPT-6.3 Astra",
+    "description": "Routes requests to GPT-6.3 Astra globally across all supported AWS Regions.",
+    "createdAt": "2026-12-11 18:56:30.647909+00:00",
+    "updatedAt": "2026-12-11 18:56:30.647909+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ap-east-2:452954105288:inference-profile/global.openai.gpt-6.3-astra",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/openai.gpt-6.3-astra"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:ap-east-2::foundation-model/openai.gpt-6.3-astra"
+      }
+    ],
+    "inferenceProfileId": "global.openai.gpt-6.3-astra",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "ap-east-2"
+  },
+  {
     "inferenceProfileName": "APAC Nova Micro",
     "description": "Routes requests to Nova Micro in ap-southeast-2, ap-northeast-1, ap-south-1, ap-northeast-2, ap-southeast-1 and ap-northeast-3.",
     "createdAt": "2025-02-17 10:00:00+00:00",
@@ -11995,25 +12229,6 @@
       }
     ],
     "inferenceProfileId": "apac.amazon.nova-pro-v1:0",
-    "status": "ACTIVE",
-    "type": "SYSTEM_DEFINED",
-    "region": "ap-southeast-1"
-  },
-  {
-    "inferenceProfileName": "Global Cohere Embed v4",
-    "description": "Routes requests to Embed v4 globally across all supported AWS Regions.",
-    "createdAt": "2025-10-01 03:48:34+00:00",
-    "updatedAt": "2025-10-01 03:48:34+00:00",
-    "inferenceProfileArn": "arn:aws:bedrock:ap-southeast-1:452954105288:inference-profile/global.cohere.embed-v4:0",
-    "models": [
-      {
-        "modelArn": "arn:aws:bedrock:::foundation-model/cohere.embed-v4:0"
-      },
-      {
-        "modelArn": "arn:aws:bedrock:ap-southeast-1::foundation-model/cohere.embed-v4:0"
-      }
-    ],
-    "inferenceProfileId": "global.cohere.embed-v4:0",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "ap-southeast-1"
@@ -12722,6 +12937,44 @@
     "region": "ap-southeast-1"
   },
   {
+    "inferenceProfileName": "Global OpenAI GPT-6.3 Astra",
+    "description": "Routes requests to GPT-6.3 Astra globally across all supported AWS Regions.",
+    "createdAt": "2026-12-11 18:54:54.175854+00:00",
+    "updatedAt": "2026-12-11 18:54:54.175854+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ap-southeast-1:452954105288:inference-profile/global.openai.gpt-6.3-astra",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/openai.gpt-6.3-astra"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:ap-southeast-1::foundation-model/openai.gpt-6.3-astra"
+      }
+    ],
+    "inferenceProfileId": "global.openai.gpt-6.3-astra",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "ap-southeast-1"
+  },
+  {
+    "inferenceProfileName": "Global Cohere Embed v4",
+    "description": "Routes requests to Cohere Embed v4 globally across all supported AWS Regions.",
+    "createdAt": "2025-10-01 03:48:34+00:00",
+    "updatedAt": "2026-12-12 06:19:32.304377+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ap-southeast-1:452954105288:inference-profile/global.cohere.embed-v4:0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/cohere.embed-v4:0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:ap-southeast-1::foundation-model/cohere.embed-v4:0"
+      }
+    ],
+    "inferenceProfileId": "global.cohere.embed-v4:0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "ap-southeast-1"
+  },
+  {
     "inferenceProfileName": "APAC Nova Micro",
     "description": "Routes requests to Nova Micro in ap-southeast-2, ap-northeast-1, ap-south-1, ap-northeast-2, ap-southeast-1 and ap-northeast-3.",
     "createdAt": "2025-02-17 20:00:00+00:00",
@@ -12810,25 +13063,6 @@
       }
     ],
     "inferenceProfileId": "apac.amazon.nova-pro-v1:0",
-    "status": "ACTIVE",
-    "type": "SYSTEM_DEFINED",
-    "region": "ap-southeast-2"
-  },
-  {
-    "inferenceProfileName": "Global Cohere Embed v4",
-    "description": "Routes requests to Embed v4 globally across all supported AWS Regions.",
-    "createdAt": "2025-10-01 03:53:18+00:00",
-    "updatedAt": "2025-10-01 03:53:18+00:00",
-    "inferenceProfileArn": "arn:aws:bedrock:ap-southeast-2:452954105288:inference-profile/global.cohere.embed-v4:0",
-    "models": [
-      {
-        "modelArn": "arn:aws:bedrock:::foundation-model/cohere.embed-v4:0"
-      },
-      {
-        "modelArn": "arn:aws:bedrock:ap-southeast-2::foundation-model/cohere.embed-v4:0"
-      }
-    ],
-    "inferenceProfileId": "global.cohere.embed-v4:0",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "ap-southeast-2"
@@ -13746,6 +13980,44 @@
     "region": "ap-southeast-2"
   },
   {
+    "inferenceProfileName": "Global OpenAI GPT-6.3 Astra",
+    "description": "Routes requests to GPT-6.3 Astra globally across all supported AWS Regions.",
+    "createdAt": "2026-12-11 18:55:25.958401+00:00",
+    "updatedAt": "2026-12-11 18:55:25.958401+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ap-southeast-2:452954105288:inference-profile/global.openai.gpt-6.3-astra",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/openai.gpt-6.3-astra"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:ap-southeast-2::foundation-model/openai.gpt-6.3-astra"
+      }
+    ],
+    "inferenceProfileId": "global.openai.gpt-6.3-astra",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "ap-southeast-2"
+  },
+  {
+    "inferenceProfileName": "Global Cohere Embed v4",
+    "description": "Routes requests to Cohere Embed v4 globally across all supported AWS Regions.",
+    "createdAt": "2025-10-01 03:53:18+00:00",
+    "updatedAt": "2026-12-12 06:18:12.895263+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ap-southeast-2:452954105288:inference-profile/global.cohere.embed-v4:0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/cohere.embed-v4:0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:ap-southeast-2::foundation-model/cohere.embed-v4:0"
+      }
+    ],
+    "inferenceProfileId": "global.cohere.embed-v4:0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "ap-southeast-2"
+  },
+  {
     "inferenceProfileName": "EU Nova Micro",
     "description": "Routes requests to Nova Micro in eu-west-3, eu-west-1, eu-central-1 and eu-north-1.",
     "createdAt": "2025-02-17 16:00:00+00:00",
@@ -13872,25 +14144,6 @@
       }
     ],
     "inferenceProfileId": "eu.cohere.embed-v4:0",
-    "status": "ACTIVE",
-    "type": "SYSTEM_DEFINED",
-    "region": "eu-central-1"
-  },
-  {
-    "inferenceProfileName": "Global Cohere Embed v4",
-    "description": "Routes requests to Embed v4 globally across all supported AWS Regions.",
-    "createdAt": "2025-10-01 02:56:53+00:00",
-    "updatedAt": "2025-10-01 02:56:53+00:00",
-    "inferenceProfileArn": "arn:aws:bedrock:eu-central-1:452954105288:inference-profile/global.cohere.embed-v4:0",
-    "models": [
-      {
-        "modelArn": "arn:aws:bedrock:::foundation-model/cohere.embed-v4:0"
-      },
-      {
-        "modelArn": "arn:aws:bedrock:eu-central-1::foundation-model/cohere.embed-v4:0"
-      }
-    ],
-    "inferenceProfileId": "global.cohere.embed-v4:0",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "eu-central-1"
@@ -15033,6 +15286,44 @@
     "region": "eu-central-1"
   },
   {
+    "inferenceProfileName": "Global OpenAI GPT-6.3 Astra",
+    "description": "Routes requests to GPT-6.3 Astra globally across all supported AWS Regions.",
+    "createdAt": "2026-12-11 18:48:48.189678+00:00",
+    "updatedAt": "2026-12-11 18:48:48.189678+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:eu-central-1:452954105288:inference-profile/global.openai.gpt-6.3-astra",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/openai.gpt-6.3-astra"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:eu-central-1::foundation-model/openai.gpt-6.3-astra"
+      }
+    ],
+    "inferenceProfileId": "global.openai.gpt-6.3-astra",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "eu-central-1"
+  },
+  {
+    "inferenceProfileName": "Global Cohere Embed v4",
+    "description": "Routes requests to Cohere Embed v4 globally across all supported AWS Regions.",
+    "createdAt": "2025-10-01 02:56:53+00:00",
+    "updatedAt": "2026-12-12 06:18:26.781415+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:eu-central-1:452954105288:inference-profile/global.cohere.embed-v4:0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/cohere.embed-v4:0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:eu-central-1::foundation-model/cohere.embed-v4:0"
+      }
+    ],
+    "inferenceProfileId": "global.cohere.embed-v4:0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "eu-central-1"
+  },
+  {
     "inferenceProfileName": "US Meta Llama 3.1 8B Instruct",
     "description": "Routes requests to Meta Llama 3.1 8B Instruct in us-east-1, us-east-2 and us-west-2.",
     "createdAt": "2024-11-01 00:00:00+00:00",
@@ -15496,25 +15787,6 @@
       }
     ],
     "inferenceProfileId": "us.cohere.embed-v4:0",
-    "status": "ACTIVE",
-    "type": "SYSTEM_DEFINED",
-    "region": "us-east-1"
-  },
-  {
-    "inferenceProfileName": "Global Cohere Embed v4",
-    "description": "Routes requests to Embed v4 globally across all supported AWS Regions.",
-    "createdAt": "2025-10-01 01:12:28+00:00",
-    "updatedAt": "2025-10-01 01:12:28+00:00",
-    "inferenceProfileArn": "arn:aws:bedrock:us-east-1:452954105288:inference-profile/global.cohere.embed-v4:0",
-    "models": [
-      {
-        "modelArn": "arn:aws:bedrock:::foundation-model/cohere.embed-v4:0"
-      },
-      {
-        "modelArn": "arn:aws:bedrock:us-east-1::foundation-model/cohere.embed-v4:0"
-      }
-    ],
-    "inferenceProfileId": "global.cohere.embed-v4:0",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "us-east-1"
@@ -17204,6 +17476,66 @@
     "region": "us-east-1"
   },
   {
+    "inferenceProfileName": "US OpenAI GPT-6.3 Astra",
+    "description": "Routes requests to GPT-6.3 Astra in us-east-1, us-east-2, us-west-2.",
+    "createdAt": "2026-12-10 20:40:23.755159+00:00",
+    "updatedAt": "2026-12-10 20:40:23.755159+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:us-east-1:452954105288:inference-profile/us.openai.gpt-6.3-astra",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:us-east-1::foundation-model/openai.gpt-6.3-astra"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-east-2::foundation-model/openai.gpt-6.3-astra"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-west-2::foundation-model/openai.gpt-6.3-astra"
+      }
+    ],
+    "inferenceProfileId": "us.openai.gpt-6.3-astra",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "us-east-1"
+  },
+  {
+    "inferenceProfileName": "Global OpenAI GPT-6.3 Astra",
+    "description": "Routes requests to GPT-6.3 Astra globally across all supported AWS Regions.",
+    "createdAt": "2026-12-10 20:40:23.962431+00:00",
+    "updatedAt": "2026-12-10 20:40:23.962431+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:us-east-1:452954105288:inference-profile/global.openai.gpt-6.3-astra",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/openai.gpt-6.3-astra"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-east-1::foundation-model/openai.gpt-6.3-astra"
+      }
+    ],
+    "inferenceProfileId": "global.openai.gpt-6.3-astra",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "us-east-1"
+  },
+  {
+    "inferenceProfileName": "Global Cohere Embed v4",
+    "description": "Routes requests to Cohere Embed v4 globally across all supported AWS Regions.",
+    "createdAt": "2025-10-01 01:12:28+00:00",
+    "updatedAt": "2026-12-12 05:57:57.251018+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:us-east-1:452954105288:inference-profile/global.cohere.embed-v4:0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/cohere.embed-v4:0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-east-1::foundation-model/cohere.embed-v4:0"
+      }
+    ],
+    "inferenceProfileId": "global.cohere.embed-v4:0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "us-east-1"
+  },
+  {
     "inferenceProfileName": "US Meta Llama 3.1 8B Instruct",
     "description": "Routes requests to Meta Llama 3.1 8B Instruct in us-east-1, us-east-2 and us-west-2.",
     "createdAt": "2024-11-01 00:00:00+00:00",
@@ -17617,25 +17949,6 @@
       }
     ],
     "inferenceProfileId": "us.cohere.embed-v4:0",
-    "status": "ACTIVE",
-    "type": "SYSTEM_DEFINED",
-    "region": "us-east-2"
-  },
-  {
-    "inferenceProfileName": "Global Cohere Embed v4",
-    "description": "Routes requests to Embed v4 globally across all supported AWS Regions.",
-    "createdAt": "2025-10-01 03:16:09+00:00",
-    "updatedAt": "2025-10-01 03:16:09+00:00",
-    "inferenceProfileArn": "arn:aws:bedrock:us-east-2:452954105288:inference-profile/global.cohere.embed-v4:0",
-    "models": [
-      {
-        "modelArn": "arn:aws:bedrock:::foundation-model/cohere.embed-v4:0"
-      },
-      {
-        "modelArn": "arn:aws:bedrock:us-east-2::foundation-model/cohere.embed-v4:0"
-      }
-    ],
-    "inferenceProfileId": "global.cohere.embed-v4:0",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "us-east-2"
@@ -19334,6 +19647,66 @@
     "region": "us-east-2"
   },
   {
+    "inferenceProfileName": "US OpenAI GPT-6.3 Astra",
+    "description": "Routes requests to GPT-6.3 Astra in us-east-1, us-east-2, us-west-2.",
+    "createdAt": "2026-12-11 18:46:46.945243+00:00",
+    "updatedAt": "2026-12-11 18:46:46.945243+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:us-east-2:452954105288:inference-profile/us.openai.gpt-6.3-astra",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:us-east-1::foundation-model/openai.gpt-6.3-astra"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-east-2::foundation-model/openai.gpt-6.3-astra"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-west-2::foundation-model/openai.gpt-6.3-astra"
+      }
+    ],
+    "inferenceProfileId": "us.openai.gpt-6.3-astra",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "us-east-2"
+  },
+  {
+    "inferenceProfileName": "Global OpenAI GPT-6.3 Astra",
+    "description": "Routes requests to GPT-6.3 Astra globally across all supported AWS Regions.",
+    "createdAt": "2026-12-11 18:46:47.126988+00:00",
+    "updatedAt": "2026-12-11 18:46:47.126988+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:us-east-2:452954105288:inference-profile/global.openai.gpt-6.3-astra",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/openai.gpt-6.3-astra"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-east-2::foundation-model/openai.gpt-6.3-astra"
+      }
+    ],
+    "inferenceProfileId": "global.openai.gpt-6.3-astra",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "us-east-2"
+  },
+  {
+    "inferenceProfileName": "Global Cohere Embed v4",
+    "description": "Routes requests to Cohere Embed v4 globally across all supported AWS Regions.",
+    "createdAt": "2025-10-01 03:16:09+00:00",
+    "updatedAt": "2026-12-12 06:17:31.783333+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:us-east-2:452954105288:inference-profile/global.cohere.embed-v4:0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/cohere.embed-v4:0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-east-2::foundation-model/cohere.embed-v4:0"
+      }
+    ],
+    "inferenceProfileId": "global.cohere.embed-v4:0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "us-east-2"
+  },
+  {
     "inferenceProfileName": "US Cohere Embed v4",
     "description": "Routes requests to Embed v4 in us-east-1, us-east-2, us-west-1, us-west-2.",
     "createdAt": "2025-10-01 03:46:44.107705+00:00",
@@ -19354,25 +19727,6 @@
       }
     ],
     "inferenceProfileId": "us.cohere.embed-v4:0",
-    "status": "ACTIVE",
-    "type": "SYSTEM_DEFINED",
-    "region": "us-west-1"
-  },
-  {
-    "inferenceProfileName": "Global Cohere Embed v4",
-    "description": "Routes requests to Embed v4 globally across all supported AWS Regions.",
-    "createdAt": "2025-10-01 03:47:02+00:00",
-    "updatedAt": "2025-10-01 03:47:02+00:00",
-    "inferenceProfileArn": "arn:aws:bedrock:us-west-1:452954105288:inference-profile/global.cohere.embed-v4:0",
-    "models": [
-      {
-        "modelArn": "arn:aws:bedrock:::foundation-model/cohere.embed-v4:0"
-      },
-      {
-        "modelArn": "arn:aws:bedrock:us-west-1::foundation-model/cohere.embed-v4:0"
-      }
-    ],
-    "inferenceProfileId": "global.cohere.embed-v4:0",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "us-west-1"
@@ -21147,6 +21501,69 @@
     "region": "us-west-1"
   },
   {
+    "inferenceProfileName": "US OpenAI GPT-6.3 Astra",
+    "description": "Routes requests to GPT-6.3 Astra in us-east-1, us-east-2, us-west-1, us-west-2.",
+    "createdAt": "2026-12-11 18:54:40.200534+00:00",
+    "updatedAt": "2026-12-11 18:54:40.200534+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:us-west-1:452954105288:inference-profile/us.openai.gpt-6.3-astra",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:us-east-1::foundation-model/openai.gpt-6.3-astra"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-east-2::foundation-model/openai.gpt-6.3-astra"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-west-1::foundation-model/openai.gpt-6.3-astra"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-west-2::foundation-model/openai.gpt-6.3-astra"
+      }
+    ],
+    "inferenceProfileId": "us.openai.gpt-6.3-astra",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "us-west-1"
+  },
+  {
+    "inferenceProfileName": "Global OpenAI GPT-6.3 Astra",
+    "description": "Routes requests to GPT-6.3 Astra globally across all supported AWS Regions.",
+    "createdAt": "2026-12-11 18:54:40.287371+00:00",
+    "updatedAt": "2026-12-11 18:54:40.287371+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:us-west-1:452954105288:inference-profile/global.openai.gpt-6.3-astra",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/openai.gpt-6.3-astra"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-west-1::foundation-model/openai.gpt-6.3-astra"
+      }
+    ],
+    "inferenceProfileId": "global.openai.gpt-6.3-astra",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "us-west-1"
+  },
+  {
+    "inferenceProfileName": "Global Cohere Embed v4",
+    "description": "Routes requests to Cohere Embed v4 globally across all supported AWS Regions.",
+    "createdAt": "2025-10-01 03:47:02+00:00",
+    "updatedAt": "2026-12-12 06:18:39.080134+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:us-west-1:452954105288:inference-profile/global.cohere.embed-v4:0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/cohere.embed-v4:0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-west-1::foundation-model/cohere.embed-v4:0"
+      }
+    ],
+    "inferenceProfileId": "global.cohere.embed-v4:0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "us-west-1"
+  },
+  {
     "inferenceProfileName": "US Meta Llama 3.1 8B Instruct",
     "description": "Routes requests to Meta Llama 3.1 8B Instruct in us-east-1, us-east-2 and us-west-2.",
     "createdAt": "2024-11-01 00:00:00+00:00",
@@ -21604,25 +22021,6 @@
       }
     ],
     "inferenceProfileId": "us.cohere.embed-v4:0",
-    "status": "ACTIVE",
-    "type": "SYSTEM_DEFINED",
-    "region": "us-west-2"
-  },
-  {
-    "inferenceProfileName": "Global Cohere Embed v4",
-    "description": "Routes requests to Embed v4 globally across all supported AWS Regions.",
-    "createdAt": "2025-10-01 03:17:42+00:00",
-    "updatedAt": "2025-10-01 03:17:42+00:00",
-    "inferenceProfileArn": "arn:aws:bedrock:us-west-2:452954105288:inference-profile/global.cohere.embed-v4:0",
-    "models": [
-      {
-        "modelArn": "arn:aws:bedrock:::foundation-model/cohere.embed-v4:0"
-      },
-      {
-        "modelArn": "arn:aws:bedrock:us-west-2::foundation-model/cohere.embed-v4:0"
-      }
-    ],
-    "inferenceProfileId": "global.cohere.embed-v4:0",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "us-west-2"
@@ -23275,6 +23673,66 @@
       }
     ],
     "inferenceProfileId": "global.amazon.ergo-1.0",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "us-west-2"
+  },
+  {
+    "inferenceProfileName": "US OpenAI GPT-6.3 Astra",
+    "description": "Routes requests to GPT-6.3 Astra in us-east-1, us-east-2, us-west-2.",
+    "createdAt": "2026-12-11 18:53:42.952743+00:00",
+    "updatedAt": "2026-12-11 18:53:42.952743+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:us-west-2:452954105288:inference-profile/us.openai.gpt-6.3-astra",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:us-east-1::foundation-model/openai.gpt-6.3-astra"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-east-2::foundation-model/openai.gpt-6.3-astra"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-west-2::foundation-model/openai.gpt-6.3-astra"
+      }
+    ],
+    "inferenceProfileId": "us.openai.gpt-6.3-astra",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "us-west-2"
+  },
+  {
+    "inferenceProfileName": "Global OpenAI GPT-6.3 Astra",
+    "description": "Routes requests to GPT-6.3 Astra globally across all supported AWS Regions.",
+    "createdAt": "2026-12-11 18:53:43.050751+00:00",
+    "updatedAt": "2026-12-11 18:53:43.050751+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:us-west-2:452954105288:inference-profile/global.openai.gpt-6.3-astra",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/openai.gpt-6.3-astra"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-west-2::foundation-model/openai.gpt-6.3-astra"
+      }
+    ],
+    "inferenceProfileId": "global.openai.gpt-6.3-astra",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "us-west-2"
+  },
+  {
+    "inferenceProfileName": "Global Cohere Embed v4",
+    "description": "Routes requests to Cohere Embed v4 globally across all supported AWS Regions.",
+    "createdAt": "2025-10-01 03:17:42+00:00",
+    "updatedAt": "2026-12-12 06:17:52.576584+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:us-west-2:452954105288:inference-profile/global.cohere.embed-v4:0",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:::foundation-model/cohere.embed-v4:0"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:us-west-2::foundation-model/cohere.embed-v4:0"
+      }
+    ],
+    "inferenceProfileId": "global.cohere.embed-v4:0",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "us-west-2"
