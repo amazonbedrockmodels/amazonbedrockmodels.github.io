@@ -967,6 +967,25 @@
     "region": "ap-south-1"
   },
   {
+    "inferenceProfileName": "IN Anthropic Claude Haiku 5.5",
+    "description": "Routes requests to Claude Haiku 5.5 in ap-south-2, ap-south-1.",
+    "createdAt": "2026-12-14 22:15:54.524956+00:00",
+    "updatedAt": "2026-12-14 22:15:54.524956+00:00",
+    "inferenceProfileArn": "arn:aws:bedrock:ap-south-1:452954105288:inference-profile/in.anthropic.claude-haiku-5-5",
+    "models": [
+      {
+        "modelArn": "arn:aws:bedrock:ap-south-2::foundation-model/anthropic.claude-haiku-5-5"
+      },
+      {
+        "modelArn": "arn:aws:bedrock:ap-south-1::foundation-model/anthropic.claude-haiku-5-5"
+      }
+    ],
+    "inferenceProfileId": "in.anthropic.claude-haiku-5-5",
+    "status": "ACTIVE",
+    "type": "SYSTEM_DEFINED",
+    "region": "ap-south-1"
+  },
+  {
     "inferenceProfileName": "EU Nova Micro",
     "description": "Routes requests to Nova Micro in eu-central-1, eu-north-1, eu-west-1 and eu-west-3.",
     "createdAt": "2025-02-17 14:00:00+00:00",

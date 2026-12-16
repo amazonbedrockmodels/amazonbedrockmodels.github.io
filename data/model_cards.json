@@ -443,14 +443,23 @@
       "pricing": {},
       "apisSupported": {},
       "endpointsSupported": {
-        "bedrockMantle": false
+        "bedrockMantle": true
       },
       "modelIds": [
         "anthropic.claude-mythos-5-2",
+        "anthropic.claude-opus-4-8",
+        "anthropic.claude-opus-5",
         "global.anthropic.claude-mythos-5-2",
         "us.anthropic.claude-mythos-5-2"
       ],
-      "mantleRegions": []
+      "mantleRegions": [
+        "ap-northeast-1",
+        "ap-south-1",
+        "eu-north-1",
+        "eu-west-1",
+        "us-east-1"
+      ],
+      "mantleCreated": 1779148800
     }
   },
   "anthropic-claude-haiku-5-5": {
@@ -471,6 +480,7 @@
         "ca.anthropic.claude-haiku-5-5",
         "eu.anthropic.claude-haiku-5-5",
         "global.anthropic.claude-haiku-5-5",
+        "in.anthropic.claude-haiku-5-5",
         "jp.anthropic.claude-haiku-5-5",
         "us.anthropic.claude-haiku-5-5"
       ],
@@ -579,14 +589,23 @@
       "pricing": {},
       "apisSupported": {},
       "endpointsSupported": {
-        "bedrockMantle": false
+        "bedrockMantle": true
       },
       "modelIds": [
         "anthropic.claude-mythos-5-1",
+        "anthropic.claude-opus-4-8",
+        "anthropic.claude-opus-5",
         "global.anthropic.claude-mythos-5-1",
         "us.anthropic.claude-mythos-5-1"
       ],
-      "mantleRegions": []
+      "mantleRegions": [
+        "ap-northeast-1",
+        "ap-south-1",
+        "eu-north-1",
+        "eu-west-1",
+        "us-east-1"
+      ],
+      "mantleCreated": 1779148800
     }
   },
   "anthropic-claude-opus-5": {
