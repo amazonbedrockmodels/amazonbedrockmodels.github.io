@@ -2289,6 +2289,8 @@
         "in.moonshotai.kimi-k3.1",
         "moonshotai.kimi-k3.1",
         "reasoning.effort",
+        "reasoning.summary",
+        "response.reasoning_summary_text.delta",
         "us.moonshotai.kimi-k3.1"
       ],
       "mantleRegions": []
@@ -2315,6 +2317,8 @@
         "in.moonshotai.kimi-k3",
         "moonshotai.kimi-k3",
         "reasoning.effort",
+        "reasoning.summary",
+        "response.reasoning_summary_text.delta",
         "us.moonshotai.kimi-k3"
       ],
       "mantleRegions": []
@@ -4166,6 +4170,8 @@
       "modelIds": [
         "global.zai.glm-5.3",
         "reasoning.effort",
+        "reasoning.summary",
+        "response.reasoning_summary_text.delta",
         "us.zai.glm-5.3",
         "zai.glm-5.3"
       ],
@@ -4193,6 +4199,8 @@
       "modelIds": [
         "global.zai.glm-5.4",
         "reasoning.effort",
+        "reasoning.summary",
+        "response.reasoning_summary_text.delta",
         "us.zai.glm-5.4",
         "zai.glm-5.4"
       ],
