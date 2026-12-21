@@ -425,7 +425,6 @@
       ],
       "mantleRegions": [
         "ap-northeast-1",
-        "ap-south-1",
         "eu-north-1",
         "eu-west-1",
         "us-east-1"
@@ -454,7 +453,6 @@
       ],
       "mantleRegions": [
         "ap-northeast-1",
-        "ap-south-1",
         "eu-north-1",
         "eu-west-1",
         "us-east-1"
@@ -510,7 +508,6 @@
         "us.anthropic.claude-sonnet-5-5"
       ],
       "mantleRegions": [
-        "ap-south-1",
         "eu-north-1",
         "eu-west-1",
         "us-east-1"
@@ -542,7 +539,6 @@
       ],
       "mantleRegions": [
         "ap-northeast-1",
-        "ap-south-1",
         "eu-north-1",
         "eu-west-1",
         "us-east-1"
@@ -571,7 +567,6 @@
       ],
       "mantleRegions": [
         "ap-northeast-1",
-        "ap-south-1",
         "eu-north-1",
         "eu-west-1",
         "us-east-1"
@@ -600,7 +595,6 @@
       ],
       "mantleRegions": [
         "ap-northeast-1",
-        "ap-south-1",
         "eu-north-1",
         "eu-west-1",
         "us-east-1"
@@ -631,7 +625,6 @@
       ],
       "mantleRegions": [
         "ap-northeast-1",
-        "ap-south-1",
         "eu-north-1",
         "eu-west-1",
         "us-east-1"
@@ -660,7 +653,6 @@
         "us.anthropic.claude-sonnet-5"
       ],
       "mantleRegions": [
-        "ap-south-1",
         "eu-north-1",
         "eu-west-1",
         "us-east-1"
@@ -707,7 +699,6 @@
       ],
       "mantleRegions": [
         "ap-northeast-1",
-        "ap-south-1",
         "eu-north-1",
         "eu-west-1",
         "us-east-1"
