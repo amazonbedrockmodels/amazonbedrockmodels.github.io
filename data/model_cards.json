@@ -404,6 +404,63 @@
       "mantleRegions": []
     }
   },
+  "anthropic-claude-opus-5-6": {
+    "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-opus-5-6.html",
+    "title": "Claude Opus 5.6",
+    "metadata": {
+      "modelLaunchDate": "December 21, 2026",
+      "contextWindow": "1M tokens",
+      "maxOutputTokens": "128K tokens",
+      "pricing": {},
+      "apisSupported": {},
+      "endpointsSupported": {
+        "bedrockMantle": true
+      },
+      "modelIds": [
+        "anthropic.claude-opus-4-8",
+        "anthropic.claude-opus-5",
+        "anthropic.claude-opus-5-5",
+        "anthropic.claude-opus-5-6",
+        "global.anthropic.claude-opus-5-6",
+        "us.anthropic.claude-opus-5-6"
+      ],
+      "mantleRegions": [
+        "ap-northeast-1",
+        "eu-north-1",
+        "eu-west-1",
+        "us-east-1"
+      ],
+      "mantleCreated": 1779148800
+    }
+  },
+  "anthropic-claude-sonnet-5-6": {
+    "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-6.html",
+    "title": "Claude Sonnet 5.6",
+    "metadata": {
+      "modelLaunchDate": "December 21, 2026",
+      "contextWindow": "1M tokens",
+      "maxOutputTokens": "128K tokens",
+      "pricing": {},
+      "apisSupported": {},
+      "endpointsSupported": {
+        "bedrockMantle": true
+      },
+      "modelIds": [
+        "anthropic.claude-sonnet-5",
+        "anthropic.claude-sonnet-5-5",
+        "anthropic.claude-sonnet-5-6",
+        "global.anthropic.claude-sonnet-5-6",
+        "in.anthropic.claude-sonnet-5-6",
+        "us.anthropic.claude-sonnet-5-6"
+      ],
+      "mantleRegions": [
+        "eu-north-1",
+        "eu-west-1",
+        "us-east-1"
+      ],
+      "mantleCreated": 1781654400
+    }
+  },
   "anthropic-claude-fable-5-2": {
     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-fable-5-2.html",
     "title": "Claude Fable 5.2",
@@ -2291,6 +2348,7 @@
     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-moonshot-ai-kimi-k3.html",
     "title": "Kimi K3",
     "metadata": {
+      "modelEolDate": "January 30, 2027",
       "contextWindow": "1M tokens",
       "pricing": {},
       "apisSupported": {
@@ -2783,6 +2841,28 @@
         "text.format",
         "text.format.type",
         "us.openai.gpt-daybreak-blue-6-sol"
+      ],
+      "mantleRegions": []
+    }
+  },
+  "openai-gpt-6-2-cyber": {
+    "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-2-cyber.html",
+    "title": "Daybreak Red: GPT-6.2 Cyber",
+    "metadata": {
+      "modelLaunchDate": "December 21, 2026",
+      "contextWindow": "1,050,000t tokens",
+      "maxOutputTokens": "128,000 tokens",
+      "pricing": {},
+      "apisSupported": {},
+      "endpointsSupported": {
+        "bedrockMantle": false
+      },
+      "modelIds": [
+        "global.openai.gpt-6.2-cyber",
+        "openai.gpt-6.2-cyber",
+        "text.format",
+        "text.format.type",
+        "us.openai.gpt-6.2-cyber"
       ],
       "mantleRegions": []
     }
@@ -4145,6 +4225,7 @@
     "title": "GLM 5.3",
     "metadata": {
       "modelLaunchDate": "October 5, 2026",
+      "modelEolDate": "January 30, 2027",
       "contextWindow": "1M tokens",
       "maxOutputTokens": "128K tokens",
       "pricing": {},
