@@ -477,6 +477,7 @@
         "anthropic.claude-fable-5-2",
         "anthropic.claude-opus-4-8",
         "anthropic.claude-opus-5",
+        "eu.anthropic.claude-fable-5-2",
         "global.anthropic.claude-fable-5-2",
         "us.anthropic.claude-fable-5-2"
       ],
@@ -505,6 +506,7 @@
         "anthropic.claude-mythos-5-2",
         "anthropic.claude-opus-4-8",
         "anthropic.claude-opus-5",
+        "eu.anthropic.claude-mythos-5-2",
         "global.anthropic.claude-mythos-5-2",
         "us.anthropic.claude-mythos-5-2"
       ],
