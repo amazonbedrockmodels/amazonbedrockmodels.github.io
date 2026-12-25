@@ -5709,54 +5709,6 @@
     }
   },
   {
-    "modelArn": "arn:aws:bedrock:eu-west-1::foundation-model/twelvelabs.marengo-embed-2-7-v1:0",
-    "modelId": "twelvelabs.marengo-embed-2-7-v1:0",
-    "modelName": "Marengo Embed v2.7",
-    "providerName": "TwelveLabs",
-    "inputModalities": [
-      "TEXT",
-      "IMAGE",
-      "SPEECH",
-      "VIDEO"
-    ],
-    "outputModalities": [
-      "EMBEDDING"
-    ],
-    "responseStreamingSupported": false,
-    "customizationsSupported": [],
-    "inferenceTypesSupported": [
-      "ON_DEMAND"
-    ],
-    "modelLifecycle": {
-      "status": "ACTIVE",
-      "startOfLifeTime": "2025-07-15 08:00:00+00:00"
-    },
-    "regions": [
-      "eu-west-1",
-      "ap-northeast-2",
-      "us-east-1"
-    ],
-    "modelCard": {
-      "modelLaunchDate": "Dec 4, 2024",
-      "modelEolDate": "November 30, 2026",
-      "contextWindow": null,
-      "maxOutputTokens": null,
-      "apisSupported": {
-        "responses": false,
-        "chatCompletions": false,
-        "invoke": false,
-        "converse": false
-      },
-      "endpointsSupported": {
-        "bedrockRuntime": true,
-        "bedrockMantle": false
-      },
-      "mantleRegions": [],
-      "pricing": {},
-      "modelCardUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-twelvelabs-marengo-embed-v2-7.html"
-    }
-  },
-  {
     "modelArn": "arn:aws:bedrock:ap-northeast-3::foundation-model/amazon.titan-embed-text-v2:0:8k",
     "modelId": "amazon.titan-embed-text-v2:0:8k",
     "modelName": "Titan Text Embeddings V2",

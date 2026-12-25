@@ -5213,37 +5213,6 @@
     "region": "eu-west-1"
   },
   {
-    "inferenceProfileName": "EU TwelveLabs Marengo Embed v2.7",
-    "description": "Routes requests to TwelveLabs Marengo Embed v2.7 in eu-west-1, eu-central-1, eu-south-1, eu-west-3, eu-south-2 and eu-north-1.",
-    "createdAt": "2025-09-04 03:31:15.856884+00:00",
-    "updatedAt": "2025-09-04 03:31:15.856884+00:00",
-    "inferenceProfileArn": "arn:aws:bedrock:eu-west-1:452954105288:inference-profile/eu.twelvelabs.marengo-embed-2-7-v1:0",
-    "models": [
-      {
-        "modelArn": "arn:aws:bedrock:eu-west-1::foundation-model/twelvelabs.marengo-embed-2-7-v1:0"
-      },
-      {
-        "modelArn": "arn:aws:bedrock:eu-central-1::foundation-model/twelvelabs.marengo-embed-2-7-v1:0"
-      },
-      {
-        "modelArn": "arn:aws:bedrock:eu-south-1::foundation-model/twelvelabs.marengo-embed-2-7-v1:0"
-      },
-      {
-        "modelArn": "arn:aws:bedrock:eu-west-3::foundation-model/twelvelabs.marengo-embed-2-7-v1:0"
-      },
-      {
-        "modelArn": "arn:aws:bedrock:eu-south-2::foundation-model/twelvelabs.marengo-embed-2-7-v1:0"
-      },
-      {
-        "modelArn": "arn:aws:bedrock:eu-north-1::foundation-model/twelvelabs.marengo-embed-2-7-v1:0"
-      }
-    ],
-    "inferenceProfileId": "eu.twelvelabs.marengo-embed-2-7-v1:0",
-    "status": "ACTIVE",
-    "type": "SYSTEM_DEFINED",
-    "region": "eu-west-1"
-  },
-  {
     "inferenceProfileName": "EU Cohere Embed v4",
     "description": "Routes requests to Embed v4 in eu-north-1, eu-west-3, eu-south-1, eu-south-2, eu-west-1, eu-central-1.",
     "createdAt": "2025-10-01 01:13:47.893072+00:00",
@@ -7556,46 +7525,6 @@
       }
     ],
     "inferenceProfileId": "apac.twelvelabs.pegasus-1-2-v1:0",
-    "status": "ACTIVE",
-    "type": "SYSTEM_DEFINED",
-    "region": "ap-northeast-2"
-  },
-  {
-    "inferenceProfileName": "APAC TwelveLabs Marengo Embed v2.7",
-    "description": "Routes requests to TwelveLabs Marengo Embed v2.7 in ap-northeast-2, ap-northeast-1, ap-northeast-3, ap-southeast-2, ap-southeast-4, ap-south-2, ap-south-1, ap-southeast-1 and ap-southeast-3.",
-    "createdAt": "2025-08-28 00:00:00+00:00",
-    "updatedAt": "2025-08-28 00:00:00+00:00",
-    "inferenceProfileArn": "arn:aws:bedrock:ap-northeast-2:452954105288:inference-profile/apac.twelvelabs.marengo-embed-2-7-v1:0",
-    "models": [
-      {
-        "modelArn": "arn:aws:bedrock:ap-northeast-2::foundation-model/twelvelabs.marengo-embed-2-7-v1:0"
-      },
-      {
-        "modelArn": "arn:aws:bedrock:ap-northeast-1::foundation-model/twelvelabs.marengo-embed-2-7-v1:0"
-      },
-      {
-        "modelArn": "arn:aws:bedrock:ap-northeast-3::foundation-model/twelvelabs.marengo-embed-2-7-v1:0"
-      },
-      {
-        "modelArn": "arn:aws:bedrock:ap-southeast-2::foundation-model/twelvelabs.marengo-embed-2-7-v1:0"
-      },
-      {
-        "modelArn": "arn:aws:bedrock:ap-southeast-4::foundation-model/twelvelabs.marengo-embed-2-7-v1:0"
-      },
-      {
-        "modelArn": "arn:aws:bedrock:ap-south-2::foundation-model/twelvelabs.marengo-embed-2-7-v1:0"
-      },
-      {
-        "modelArn": "arn:aws:bedrock:ap-south-1::foundation-model/twelvelabs.marengo-embed-2-7-v1:0"
-      },
-      {
-        "modelArn": "arn:aws:bedrock:ap-southeast-1::foundation-model/twelvelabs.marengo-embed-2-7-v1:0"
-      },
-      {
-        "modelArn": "arn:aws:bedrock:ap-southeast-3::foundation-model/twelvelabs.marengo-embed-2-7-v1:0"
-      }
-    ],
-    "inferenceProfileId": "apac.twelvelabs.marengo-embed-2-7-v1:0",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "ap-northeast-2"
@@ -16254,31 +16183,6 @@
       }
     ],
     "inferenceProfileId": "us.stability.stable-conservative-upscale-v1:0",
-    "status": "ACTIVE",
-    "type": "SYSTEM_DEFINED",
-    "region": "us-east-1"
-  },
-  {
-    "inferenceProfileName": "US TwelveLabs Marengo Embed v2.7",
-    "description": "Routes requests to TwelveLabs Marengo Embed v2.7 in us-east-1, us-east-2, us-west-2 and us-west-1.",
-    "createdAt": "2025-08-28 00:00:00+00:00",
-    "updatedAt": "2025-08-28 00:00:00+00:00",
-    "inferenceProfileArn": "arn:aws:bedrock:us-east-1:452954105288:inference-profile/us.twelvelabs.marengo-embed-2-7-v1:0",
-    "models": [
-      {
-        "modelArn": "arn:aws:bedrock:us-east-1::foundation-model/twelvelabs.marengo-embed-2-7-v1:0"
-      },
-      {
-        "modelArn": "arn:aws:bedrock:us-east-2::foundation-model/twelvelabs.marengo-embed-2-7-v1:0"
-      },
-      {
-        "modelArn": "arn:aws:bedrock:us-west-2::foundation-model/twelvelabs.marengo-embed-2-7-v1:0"
-      },
-      {
-        "modelArn": "arn:aws:bedrock:us-west-1::foundation-model/twelvelabs.marengo-embed-2-7-v1:0"
-      }
-    ],
-    "inferenceProfileId": "us.twelvelabs.marengo-embed-2-7-v1:0",
     "status": "ACTIVE",
     "type": "SYSTEM_DEFINED",
     "region": "us-east-1"
